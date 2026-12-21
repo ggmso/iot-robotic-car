@@ -7,3 +7,12 @@ secrets.h
 build/
 .vscode/
 .DS_Store
+
+# Local Node-RED credentials and runtime data
+flows_cred.json
+*_cred.json
+.flows_cred.json.backup
+dashboard/flows.local.json
+dashboard/node_modules/
+dashboard/.config*.json
+dashboard/settings.js

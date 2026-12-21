@@ -1,0 +1,7455 @@
+[
+  {
+    "id": "7f653c540a8ced87",
+    "type": "tab",
+    "label": "Robot Explorer",
+    "disabled": true,
+    "info": "",
+    "env": []
+  },
+  {
+    "id": "11c28ff8d754c8cf",
+    "type": "tab",
+    "label": "Robot Explorer - Gráficos",
+    "disabled": true,
+    "info": "",
+    "env": []
+  },
+  {
+    "id": "023c4fabe50e1cdd",
+    "type": "tab",
+    "label": "GuardBot",
+    "disabled": true,
+    "info": "",
+    "env": []
+  },
+  {
+    "id": "86b360808762a3fa",
+    "type": "tab",
+    "label": "Style",
+    "disabled": true,
+    "info": "",
+    "env": []
+  },
+  {
+    "id": "268acf4a8432691b",
+    "type": "mqtt-broker",
+    "name": "Private lab MQTT broker",
+    "broker": "127.0.0.1",
+    "port": "1883",
+    "clientid": "",
+    "autoConnect": false,
+    "usetls": false,
+    "protocolVersion": "4",
+    "keepalive": "60",
+    "cleansession": true,
+    "autoUnsubscribe": true,
+    "birthTopic": "",
+    "birthQos": "0",
+    "birthRetain": "false",
+    "birthPayload": "",
+    "birthMsg": {},
+    "closeTopic": "",
+    "closeQos": "0",
+    "closeRetain": "false",
+    "closePayload": "",
+    "closeMsg": {},
+    "willTopic": "",
+    "willQos": "0",
+    "willRetain": "false",
+    "willPayload": "",
+    "willMsg": {},
+    "userProps": "",
+    "sessionExpiry": ""
+  },
+  {
+    "id": "23953a233f72dc60",
+    "type": "ui_base",
+    "theme": {
+      "name": "theme-custom",
+      "lightTheme": {
+        "default": "#0094CE",
+        "baseColor": "#0029cc",
+        "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+        "edited": true,
+        "reset": false
+      },
+      "darkTheme": {
+        "default": "#097479",
+        "baseColor": "#097479",
+        "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+        "edited": true,
+        "reset": false
+      },
+      "customTheme": {
+        "name": "Untitled Theme 1",
+        "default": "#4B7930",
+        "baseColor": "#307991",
+        "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+        "reset": false
+      },
+      "themeState": {
+        "base-color": {
+          "default": "#4B7930",
+          "value": "#307991",
+          "edited": true
+        },
+        "page-titlebar-backgroundColor": {
+          "value": "#307991",
+          "edited": false
+        },
+        "page-backgroundColor": {
+          "value": "#111111",
+          "edited": false
+        },
+        "page-sidebar-backgroundColor": {
+          "value": "#333333",
+          "edited": false
+        },
+        "group-textColor": {
+          "value": "#4aa5c3",
+          "edited": false
+        },
+        "group-borderColor": {
+          "value": "#555555",
+          "edited": true
+        },
+        "group-backgroundColor": {
+          "value": "#333333",
+          "edited": false
+        },
+        "widget-textColor": {
+          "value": "#eeeeee",
+          "edited": false
+        },
+        "widget-backgroundColor": {
+          "value": "#307991",
+          "edited": false
+        },
+        "widget-borderColor": {
+          "value": "#333333",
+          "edited": true
+        },
+        "base-font": {
+          "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+        }
+      },
+      "angularTheme": {
+        "primary": "indigo",
+        "accents": "blue",
+        "warn": "red",
+        "background": "grey",
+        "palette": "light"
+      }
+    },
+    "site": {
+      "name": "Node-RED Dashboard",
+      "hideToolbar": "false",
+      "allowSwipe": "false",
+      "lockMenu": "false",
+      "allowTempTheme": "true",
+      "dateFormat": "DD/MM/YYYY",
+      "sizes": {
+        "sx": 48,
+        "sy": 48,
+        "gx": 6,
+        "gy": 6,
+        "cx": 6,
+        "cy": 6,
+        "px": 0,
+        "py": 0
+      }
+    }
+  },
+  {
+    "id": "f25daf229f058a19",
+    "type": "mongodb4-client",
+    "name": "Local Robot Explorer database",
+    "protocol": "mongodb",
+    "hostname": "127.0.0.1",
+    "port": "27017",
+    "dbName": "robot_explorer",
+    "appName": "",
+    "authSource": "",
+    "authMechanism": "DEFAULT",
+    "tls": false,
+    "tlsCAFile": "",
+    "tlsCertificateKeyFile": "",
+    "tlsInsecure": false,
+    "connectTimeoutMS": "30000",
+    "socketTimeoutMS": "0",
+    "minPoolSize": "0",
+    "maxPoolSize": "100",
+    "maxIdleTimeMS": "0",
+    "uri": "mongodb://127.0.0.1:27017/robot_explorer",
+    "advanced": "{}",
+    "uriTabActive": "tab-uri-advanced"
+  },
+  {
+    "id": "b6f15dc8d4497788",
+    "type": "ui_tab",
+    "name": "Sensores de Movimento",
+    "icon": "dashboard",
+    "order": 2,
+    "disabled": false,
+    "hidden": false
+  },
+  {
+    "id": "539d8ba4f6b5d1a9",
+    "type": "ui_tab",
+    "name": "Sensores Atmosfericos",
+    "icon": "dashboard",
+    "order": 3,
+    "disabled": false,
+    "hidden": false
+  },
+  {
+    "id": "e58e767e47f65d60",
+    "type": "ui_tab",
+    "name": "Central de Controlos",
+    "icon": "dashboard",
+    "order": 1,
+    "disabled": false,
+    "hidden": false
+  },
+  {
+    "id": "676cca33bde4e152",
+    "type": "ui_group",
+    "name": "Sensor de Temperatura e Humidade",
+    "tab": "539d8ba4f6b5d1a9",
+    "order": 1,
+    "disp": true,
+    "width": 8,
+    "collapse": false,
+    "className": ""
+  },
+  {
+    "id": "94b6afd5ba24bb20",
+    "type": "ui_group",
+    "name": "Sensor de Luz",
+    "tab": "539d8ba4f6b5d1a9",
+    "order": 3,
+    "disp": true,
+    "width": 9,
+    "collapse": false,
+    "className": ""
+  },
+  {
+    "id": "c84845bbe6aed1eb",
+    "type": "ui_group",
+    "name": "Sensor de Qualidade do Ar",
+    "tab": "539d8ba4f6b5d1a9",
+    "order": 4,
+    "disp": true,
+    "width": 5,
+    "collapse": false,
+    "className": ""
+  },
+  {
+    "id": "eb16ad6afd120216",
+    "type": "ui_group",
+    "name": "Sensor de Chuva",
+    "tab": "539d8ba4f6b5d1a9",
+    "order": 5,
+    "disp": true,
+    "width": 5,
+    "collapse": false,
+    "className": ""
+  },
+  {
+    "id": "737897e4dc1ab393",
+    "type": "ui_group",
+    "name": "Sensores de Distância",
+    "tab": "b6f15dc8d4497788",
+    "order": 1,
+    "disp": true,
+    "width": 14,
+    "collapse": false,
+    "className": ""
+  },
+  {
+    "id": "141647100bb866c4",
+    "type": "ui_group",
+    "name": "Acelerometro",
+    "tab": "b6f15dc8d4497788",
+    "order": 3,
+    "disp": true,
+    "width": 6,
+    "collapse": false,
+    "className": ""
+  },
+  {
+    "id": "20af8eb8b9d370a2",
+    "type": "ui_group",
+    "name": "Giroscópio",
+    "tab": "b6f15dc8d4497788",
+    "order": 4,
+    "disp": true,
+    "width": 6,
+    "collapse": false,
+    "className": ""
+  },
+  {
+    "id": "3d31704e8de89fcb",
+    "type": "ui_group",
+    "name": "LOG",
+    "tab": "539d8ba4f6b5d1a9",
+    "order": 6,
+    "disp": true,
+    "width": 27,
+    "collapse": false,
+    "className": ""
+  },
+  {
+    "id": "17cc6150ced69525",
+    "type": "ui_group",
+    "name": "LOG",
+    "tab": "b6f15dc8d4497788",
+    "order": 5,
+    "disp": true,
+    "width": 26,
+    "collapse": false,
+    "className": ""
+  },
+  {
+    "id": "50cf1f1a866f0a62",
+    "type": "ui_group",
+    "name": "LOG",
+    "tab": "e58e767e47f65d60",
+    "order": 4,
+    "disp": true,
+    "width": 6,
+    "collapse": false,
+    "className": ""
+  },
+  {
+    "id": "3a2a509e48cb8948",
+    "type": "ui_group",
+    "name": "Movimento",
+    "tab": "e58e767e47f65d60",
+    "order": 4,
+    "disp": true,
+    "width": 14,
+    "collapse": false,
+    "className": ""
+  },
+  {
+    "id": "b0842edc17a666ba",
+    "type": "ui_group",
+    "name": "Switches",
+    "tab": "e58e767e47f65d60",
+    "order": 3,
+    "disp": true,
+    "width": "7",
+    "collapse": false,
+    "className": ""
+  },
+  {
+    "id": "3a4788e1110c9750",
+    "type": "ui_tab",
+    "name": "Guard ROBOT",
+    "icon": "dashboard",
+    "order": 5,
+    "disabled": false,
+    "hidden": false
+  },
+  {
+    "id": "b4762c254cf7a60a",
+    "type": "ui_group",
+    "name": "",
+    "tab": "3a4788e1110c9750",
+    "order": 1,
+    "disp": true,
+    "width": 25,
+    "collapse": false,
+    "className": ""
+  },
+  {
+    "id": "4febe2b9b906a832",
+    "type": "ui_spacer",
+    "z": "11c28ff8d754c8cf",
+    "name": "spacer",
+    "group": "737897e4dc1ab393",
+    "order": 2,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "afc9ea96451d0f0d",
+    "type": "ui_spacer",
+    "z": "11c28ff8d754c8cf",
+    "name": "spacer",
+    "group": "737897e4dc1ab393",
+    "order": 4,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "60a68c51519058b2",
+    "type": "ui_spacer",
+    "z": "11c28ff8d754c8cf",
+    "name": "spacer",
+    "group": "737897e4dc1ab393",
+    "order": 5,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "8412540c3fee7173",
+    "type": "ui_spacer",
+    "z": "11c28ff8d754c8cf",
+    "name": "spacer",
+    "group": "737897e4dc1ab393",
+    "order": 6,
+    "width": 14,
+    "height": 1
+  },
+  {
+    "id": "47cea6293f110449",
+    "type": "ui_spacer",
+    "z": "11c28ff8d754c8cf",
+    "name": "spacer",
+    "group": "737897e4dc1ab393",
+    "order": 8,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "9b0fa4834e1c9273",
+    "type": "ui_spacer",
+    "z": "11c28ff8d754c8cf",
+    "name": "spacer",
+    "group": "737897e4dc1ab393",
+    "order": 10,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "b3927ad1800890bc",
+    "type": "ui_spacer",
+    "z": "11c28ff8d754c8cf",
+    "name": "spacer",
+    "group": "737897e4dc1ab393",
+    "order": 11,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "64c86bae3502f9d6",
+    "type": "ui_spacer",
+    "z": "11c28ff8d754c8cf",
+    "name": "spacer",
+    "group": "141647100bb866c4",
+    "order": 1,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "bc7a6525ce2a405e",
+    "type": "ui_spacer",
+    "z": "11c28ff8d754c8cf",
+    "name": "spacer",
+    "group": "141647100bb866c4",
+    "order": 3,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "9aaf0cc505d4855a",
+    "type": "ui_spacer",
+    "z": "11c28ff8d754c8cf",
+    "name": "spacer",
+    "group": "141647100bb866c4",
+    "order": 4,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "09a88a7af0e2eb1f",
+    "type": "ui_spacer",
+    "z": "11c28ff8d754c8cf",
+    "name": "spacer",
+    "group": "141647100bb866c4",
+    "order": 5,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "b6e2b332a9433cc0",
+    "type": "ui_spacer",
+    "z": "11c28ff8d754c8cf",
+    "name": "spacer",
+    "group": "141647100bb866c4",
+    "order": 6,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "781f6943557a9c24",
+    "type": "ui_spacer",
+    "z": "11c28ff8d754c8cf",
+    "name": "spacer",
+    "group": "141647100bb866c4",
+    "order": 7,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "1d804ec5bec21953",
+    "type": "ui_spacer",
+    "z": "11c28ff8d754c8cf",
+    "name": "spacer",
+    "group": "141647100bb866c4",
+    "order": 8,
+    "width": 6,
+    "height": 1
+  },
+  {
+    "id": "da4b7867e193a305",
+    "type": "ui_spacer",
+    "z": "11c28ff8d754c8cf",
+    "name": "spacer",
+    "group": "20af8eb8b9d370a2",
+    "order": 1,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "796a67dbcdd7bef4",
+    "type": "ui_spacer",
+    "z": "11c28ff8d754c8cf",
+    "name": "spacer",
+    "group": "20af8eb8b9d370a2",
+    "order": 3,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "f165e385e980d578",
+    "type": "ui_spacer",
+    "z": "11c28ff8d754c8cf",
+    "name": "spacer",
+    "group": "20af8eb8b9d370a2",
+    "order": 4,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "fb4de25bdb46d2fc",
+    "type": "ui_spacer",
+    "z": "11c28ff8d754c8cf",
+    "name": "spacer",
+    "group": "20af8eb8b9d370a2",
+    "order": 5,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "43ab333f88ba2c81",
+    "type": "ui_spacer",
+    "z": "11c28ff8d754c8cf",
+    "name": "spacer",
+    "group": "20af8eb8b9d370a2",
+    "order": 6,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "aa4c29369ae27277",
+    "type": "ui_spacer",
+    "z": "11c28ff8d754c8cf",
+    "name": "spacer",
+    "group": "20af8eb8b9d370a2",
+    "order": 7,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "b92da77f51cc28fb",
+    "type": "ui_spacer",
+    "z": "11c28ff8d754c8cf",
+    "name": "spacer",
+    "group": "20af8eb8b9d370a2",
+    "order": 8,
+    "width": 6,
+    "height": 1
+  },
+  {
+    "id": "0298894f40e94410",
+    "type": "ui_spacer",
+    "z": "11c28ff8d754c8cf",
+    "name": "spacer",
+    "group": "676cca33bde4e152",
+    "order": 3,
+    "width": 8,
+    "height": 1
+  },
+  {
+    "id": "e0a2324f8741bfd5",
+    "type": "ui_spacer",
+    "z": "11c28ff8d754c8cf",
+    "name": "spacer",
+    "group": "c84845bbe6aed1eb",
+    "order": 1,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "57a96bcbedcfc0f9",
+    "type": "ui_spacer",
+    "z": "11c28ff8d754c8cf",
+    "name": "spacer",
+    "group": "c84845bbe6aed1eb",
+    "order": 3,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "a02f944c3a4d1adb",
+    "type": "ui_spacer",
+    "z": "11c28ff8d754c8cf",
+    "name": "spacer",
+    "group": "c84845bbe6aed1eb",
+    "order": 4,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "3bce65e39ae1a387",
+    "type": "ui_spacer",
+    "z": "11c28ff8d754c8cf",
+    "name": "spacer",
+    "group": "c84845bbe6aed1eb",
+    "order": 5,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "0dcc2df8320264be",
+    "type": "ui_spacer",
+    "z": "11c28ff8d754c8cf",
+    "name": "spacer",
+    "group": "c84845bbe6aed1eb",
+    "order": 6,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "7131a0b48b3e3ef2",
+    "type": "ui_spacer",
+    "z": "11c28ff8d754c8cf",
+    "name": "spacer",
+    "group": "c84845bbe6aed1eb",
+    "order": 7,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "88511ba07d184fa1",
+    "type": "ui_spacer",
+    "z": "11c28ff8d754c8cf",
+    "name": "spacer",
+    "group": "c84845bbe6aed1eb",
+    "order": 9,
+    "width": 5,
+    "height": 1
+  },
+  {
+    "id": "6b2a8a0a95dfb80b",
+    "type": "ui_spacer",
+    "z": "11c28ff8d754c8cf",
+    "name": "spacer",
+    "group": "eb16ad6afd120216",
+    "order": 1,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "2309e998462218f8",
+    "type": "ui_spacer",
+    "z": "11c28ff8d754c8cf",
+    "name": "spacer",
+    "group": "eb16ad6afd120216",
+    "order": 3,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "113ba283289d4e45",
+    "type": "ui_spacer",
+    "z": "11c28ff8d754c8cf",
+    "name": "spacer",
+    "group": "eb16ad6afd120216",
+    "order": 4,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "d238cee76d6bd8e8",
+    "type": "ui_spacer",
+    "z": "11c28ff8d754c8cf",
+    "name": "spacer",
+    "group": "eb16ad6afd120216",
+    "order": 5,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "ae461ea1600cec2b",
+    "type": "ui_spacer",
+    "z": "11c28ff8d754c8cf",
+    "name": "spacer",
+    "group": "eb16ad6afd120216",
+    "order": 6,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "ebe6fc10eea43cef",
+    "type": "ui_spacer",
+    "z": "11c28ff8d754c8cf",
+    "name": "spacer",
+    "group": "eb16ad6afd120216",
+    "order": 7,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "03a4813025f4528b",
+    "type": "ui_spacer",
+    "z": "11c28ff8d754c8cf",
+    "name": "spacer",
+    "group": "eb16ad6afd120216",
+    "order": 9,
+    "width": 5,
+    "height": 1
+  },
+  {
+    "id": "3613baa5832cb688",
+    "type": "ui_spacer",
+    "z": "023c4fabe50e1cdd",
+    "name": "spacer",
+    "group": "b4762c254cf7a60a",
+    "order": 1,
+    "width": 3,
+    "height": 1
+  },
+  {
+    "id": "c6308bd63da340fb",
+    "type": "ui_spacer",
+    "z": "023c4fabe50e1cdd",
+    "name": "spacer",
+    "group": "b4762c254cf7a60a",
+    "order": 3,
+    "width": 5,
+    "height": 1
+  },
+  {
+    "id": "00a6c92fddad8e32",
+    "type": "ui_spacer",
+    "z": "023c4fabe50e1cdd",
+    "name": "spacer",
+    "group": "b4762c254cf7a60a",
+    "order": 5,
+    "width": 3,
+    "height": 1
+  },
+  {
+    "id": "243d5bf9ca16d56a",
+    "type": "ui_spacer",
+    "z": "023c4fabe50e1cdd",
+    "name": "spacer",
+    "group": "b4762c254cf7a60a",
+    "order": 6,
+    "width": 5,
+    "height": 1
+  },
+  {
+    "id": "a798706dbbdf5791",
+    "type": "ui_spacer",
+    "z": "023c4fabe50e1cdd",
+    "name": "spacer",
+    "group": "b4762c254cf7a60a",
+    "order": 7,
+    "width": 3,
+    "height": 1
+  },
+  {
+    "id": "f7dbde072d234a87",
+    "type": "ui_spacer",
+    "z": "023c4fabe50e1cdd",
+    "name": "spacer",
+    "group": "b4762c254cf7a60a",
+    "order": 8,
+    "width": 5,
+    "height": 1
+  },
+  {
+    "id": "8ac39d47e4219186",
+    "type": "ui_spacer",
+    "z": "023c4fabe50e1cdd",
+    "name": "spacer",
+    "group": "b4762c254cf7a60a",
+    "order": 9,
+    "width": 3,
+    "height": 1
+  },
+  {
+    "id": "0d72096ce2f2f0ba",
+    "type": "ui_spacer",
+    "z": "023c4fabe50e1cdd",
+    "name": "spacer",
+    "group": "b4762c254cf7a60a",
+    "order": 10,
+    "width": 5,
+    "height": 1
+  },
+  {
+    "id": "29209bb105db177c",
+    "type": "ui_spacer",
+    "z": "023c4fabe50e1cdd",
+    "name": "spacer",
+    "group": "b4762c254cf7a60a",
+    "order": 11,
+    "width": 14,
+    "height": 1
+  },
+  {
+    "id": "2115efacf03e4244",
+    "type": "ui_spacer",
+    "z": "023c4fabe50e1cdd",
+    "name": "spacer",
+    "group": "b4762c254cf7a60a",
+    "order": 12,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "fc5efa6676fd8974",
+    "type": "ui_spacer",
+    "z": "023c4fabe50e1cdd",
+    "name": "spacer",
+    "group": "b4762c254cf7a60a",
+    "order": 14,
+    "width": 3,
+    "height": 1
+  },
+  {
+    "id": "5453b55bf3f7a706",
+    "type": "ui_spacer",
+    "z": "023c4fabe50e1cdd",
+    "name": "spacer",
+    "group": "b4762c254cf7a60a",
+    "order": 15,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "0640ecc6252548c0",
+    "type": "ui_spacer",
+    "z": "023c4fabe50e1cdd",
+    "name": "spacer",
+    "group": "b4762c254cf7a60a",
+    "order": 16,
+    "width": 3,
+    "height": 1
+  },
+  {
+    "id": "4e63cc2a3461fcaa",
+    "type": "ui_spacer",
+    "z": "023c4fabe50e1cdd",
+    "name": "spacer",
+    "group": "b4762c254cf7a60a",
+    "order": 17,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "60d1f5af58638ae2",
+    "type": "ui_spacer",
+    "z": "023c4fabe50e1cdd",
+    "name": "spacer",
+    "group": "b4762c254cf7a60a",
+    "order": 18,
+    "width": 3,
+    "height": 1
+  },
+  {
+    "id": "b04efab9532972ae",
+    "type": "ui_spacer",
+    "z": "023c4fabe50e1cdd",
+    "name": "spacer",
+    "group": "b4762c254cf7a60a",
+    "order": 19,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "90ab674d1e0be18d",
+    "type": "ui_spacer",
+    "z": "023c4fabe50e1cdd",
+    "name": "spacer",
+    "group": "b4762c254cf7a60a",
+    "order": 20,
+    "width": 3,
+    "height": 1
+  },
+  {
+    "id": "d3855d46178ed95f",
+    "type": "ui_spacer",
+    "z": "023c4fabe50e1cdd",
+    "name": "spacer",
+    "group": "b4762c254cf7a60a",
+    "order": 21,
+    "width": 14,
+    "height": 1
+  },
+  {
+    "id": "01fbf46044162648",
+    "type": "ui_spacer",
+    "z": "7f653c540a8ced87",
+    "name": "spacer",
+    "group": "b0842edc17a666ba",
+    "order": 4,
+    "width": 7,
+    "height": 1
+  },
+  {
+    "id": "fa0143a73e7bbd11",
+    "type": "ui_spacer",
+    "z": "7f653c540a8ced87",
+    "name": "spacer",
+    "group": "b0842edc17a666ba",
+    "order": 6,
+    "width": 7,
+    "height": 1
+  },
+  {
+    "id": "22a184377c916a7b",
+    "type": "ui_spacer",
+    "z": "7f653c540a8ced87",
+    "name": "spacer",
+    "group": "b0842edc17a666ba",
+    "order": 8,
+    "width": 7,
+    "height": 1
+  },
+  {
+    "id": "de8528e06dfeb48c",
+    "type": "ui_spacer",
+    "z": "7f653c540a8ced87",
+    "name": "spacer",
+    "group": "b0842edc17a666ba",
+    "order": 9,
+    "width": 2,
+    "height": 1
+  },
+  {
+    "id": "6767cd6fdc6be500",
+    "type": "ui_spacer",
+    "z": "7f653c540a8ced87",
+    "name": "spacer",
+    "group": "b0842edc17a666ba",
+    "order": 11,
+    "width": 2,
+    "height": 1
+  },
+  {
+    "id": "4abe857abd326aec",
+    "type": "ui_spacer",
+    "z": "7f653c540a8ced87",
+    "name": "spacer",
+    "group": "3a2a509e48cb8948",
+    "order": 1,
+    "width": 5,
+    "height": 1
+  },
+  {
+    "id": "8fcec214ba55feb8",
+    "type": "ui_spacer",
+    "z": "7f653c540a8ced87",
+    "name": "spacer",
+    "group": "3a2a509e48cb8948",
+    "order": 3,
+    "width": 5,
+    "height": 1
+  },
+  {
+    "id": "646c76d2b30cd8f9",
+    "type": "ui_spacer",
+    "z": "7f653c540a8ced87",
+    "name": "spacer",
+    "group": "3a2a509e48cb8948",
+    "order": 4,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "f9e3106f28b0f4ea",
+    "type": "ui_spacer",
+    "z": "7f653c540a8ced87",
+    "name": "spacer",
+    "group": "3a2a509e48cb8948",
+    "order": 8,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "719c16c0c2dd2477",
+    "type": "ui_spacer",
+    "z": "7f653c540a8ced87",
+    "name": "spacer",
+    "group": "3a2a509e48cb8948",
+    "order": 9,
+    "width": 14,
+    "height": 1
+  },
+  {
+    "id": "49a202b8f20393d6",
+    "type": "ui_spacer",
+    "z": "7f653c540a8ced87",
+    "name": "spacer",
+    "group": "3a2a509e48cb8948",
+    "order": 10,
+    "width": 14,
+    "height": 1
+  },
+  {
+    "id": "c6927f2d8a8f0ad8",
+    "type": "ui_spacer",
+    "z": "7f653c540a8ced87",
+    "name": "spacer",
+    "group": "3a2a509e48cb8948",
+    "order": 11,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "a9d412182f7c561b",
+    "type": "ui_spacer",
+    "z": "7f653c540a8ced87",
+    "name": "spacer",
+    "group": "3a2a509e48cb8948",
+    "order": 13,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "c0ebdb56d2c35a09",
+    "type": "ui_spacer",
+    "z": "7f653c540a8ced87",
+    "name": "spacer",
+    "group": "3a2a509e48cb8948",
+    "order": 14,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "f4f5d0a0da333d1f",
+    "type": "ui_spacer",
+    "z": "7f653c540a8ced87",
+    "name": "spacer",
+    "group": "3a2a509e48cb8948",
+    "order": 15,
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": "21b57c84cbca1858",
+    "type": "ui_spacer",
+    "z": "7f653c540a8ced87",
+    "name": "spacer",
+    "group": "3a2a509e48cb8948",
+    "order": 16,
+    "width": 14,
+    "height": 1
+  },
+  {
+    "id": "2461933fdc94bd2c",
+    "type": "ui_spacer",
+    "z": "7f653c540a8ced87",
+    "name": "spacer",
+    "group": "3a2a509e48cb8948",
+    "order": 17,
+    "width": 14,
+    "height": 1
+  },
+  {
+    "id": "c0513430bd10ef38",
+    "type": "ui_spacer",
+    "z": "7f653c540a8ced87",
+    "name": "spacer",
+    "group": "3a2a509e48cb8948",
+    "order": 18,
+    "width": 2,
+    "height": 1
+  },
+  {
+    "id": "2e954a6abc10ae06",
+    "type": "ui_spacer",
+    "z": "7f653c540a8ced87",
+    "name": "spacer",
+    "group": "3a2a509e48cb8948",
+    "order": 20,
+    "width": 2,
+    "height": 1
+  },
+  {
+    "id": "a93ab1ca2ab1518c",
+    "type": "ui_spacer",
+    "z": "7f653c540a8ced87",
+    "name": "spacer",
+    "group": "3a2a509e48cb8948",
+    "order": 22,
+    "width": 2,
+    "height": 1
+  },
+  {
+    "id": "43d832a80c58b213",
+    "type": "mqtt in",
+    "z": "7f653c540a8ced87",
+    "name": "",
+    "topic": "/your-unique-lab-robot/Temperatura",
+    "qos": "2",
+    "datatype": "auto-detect",
+    "broker": "268acf4a8432691b",
+    "nl": false,
+    "rap": true,
+    "rh": 0,
+    "inputs": 0,
+    "x": 380,
+    "y": 200,
+    "wires": [
+      [
+        "56a15c55bd0f9b75"
+      ]
+    ]
+  },
+  {
+    "id": "1cc2243af964a952",
+    "type": "mqtt in",
+    "z": "7f653c540a8ced87",
+    "name": "",
+    "topic": "/your-unique-lab-robot/Humidade",
+    "qos": "2",
+    "datatype": "auto-detect",
+    "broker": "268acf4a8432691b",
+    "nl": false,
+    "rap": true,
+    "rh": 0,
+    "inputs": 0,
+    "x": 370,
+    "y": 260,
+    "wires": [
+      [
+        "92c16ceb1b6dde19"
+      ]
+    ]
+  },
+  {
+    "id": "e5ad6bfd73001f72",
+    "type": "mqtt in",
+    "z": "7f653c540a8ced87",
+    "name": "",
+    "topic": "/your-unique-lab-robot/Luz/Ambiente",
+    "qos": "2",
+    "datatype": "auto-detect",
+    "broker": "268acf4a8432691b",
+    "nl": false,
+    "rap": true,
+    "rh": 0,
+    "inputs": 0,
+    "x": 380,
+    "y": 320,
+    "wires": [
+      [
+        "febaccde36d679e9"
+      ]
+    ]
+  },
+  {
+    "id": "2be59f41c7512308",
+    "type": "mqtt in",
+    "z": "7f653c540a8ced87",
+    "name": "",
+    "topic": "/your-unique-lab-robot/DistanciaF",
+    "qos": "2",
+    "datatype": "auto-detect",
+    "broker": "268acf4a8432691b",
+    "nl": false,
+    "rap": true,
+    "rh": 0,
+    "inputs": 0,
+    "x": 370,
+    "y": 780,
+    "wires": [
+      [
+        "b6af0fd6485b4517"
+      ]
+    ]
+  },
+  {
+    "id": "fe4f541836b6097d",
+    "type": "mqtt in",
+    "z": "7f653c540a8ced87",
+    "name": "",
+    "topic": "/your-unique-lab-robot/DistanciaT",
+    "qos": "2",
+    "datatype": "auto-detect",
+    "broker": "268acf4a8432691b",
+    "nl": false,
+    "rap": true,
+    "rh": 0,
+    "inputs": 0,
+    "x": 370,
+    "y": 840,
+    "wires": [
+      [
+        "a277f33617c05af9"
+      ]
+    ]
+  },
+  {
+    "id": "b4da866704453a4b",
+    "type": "mqtt in",
+    "z": "7f653c540a8ced87",
+    "name": "",
+    "topic": "/your-unique-lab-robot/Luz/IR",
+    "qos": "2",
+    "datatype": "auto-detect",
+    "broker": "268acf4a8432691b",
+    "nl": false,
+    "rap": true,
+    "rh": 0,
+    "inputs": 0,
+    "x": 360,
+    "y": 380,
+    "wires": [
+      [
+        "03e2e78a9bd82a70"
+      ]
+    ]
+  },
+  {
+    "id": "c53658bcc5765f8b",
+    "type": "mqtt in",
+    "z": "7f653c540a8ced87",
+    "name": "",
+    "topic": "/your-unique-lab-robot/Luz/Exposicao",
+    "qos": "2",
+    "datatype": "auto-detect",
+    "broker": "268acf4a8432691b",
+    "nl": false,
+    "rap": true,
+    "rh": 0,
+    "inputs": 0,
+    "x": 380,
+    "y": 440,
+    "wires": [
+      [
+        "f42bc58c4d5af8b7"
+      ]
+    ]
+  },
+  {
+    "id": "74e704b43d22b106",
+    "type": "mongodb4",
+    "z": "7f653c540a8ced87",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "",
+    "x": 1190,
+    "y": 880,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "e7d8395a3a1d0c48",
+    "type": "mongodb4",
+    "z": "7f653c540a8ced87",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "Find",
+    "x": 2440,
+    "y": 180,
+    "wires": [
+      [
+        "0baa6f014237af26"
+      ]
+    ]
+  },
+  {
+    "id": "0baa6f014237af26",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Seleciona Temperatura",
+    "func": "// Skip empty database results.\nif (!Array.isArray(msg.payload) || msg.payload.length === 0) return null;\n// Supondo que msg.payload contenha um array de objetos\nlet objetos = msg.payload;\nlet ultimoObjeto = objetos[objetos.length - 1];\nmsg.payload = ultimoObjeto.valor;\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 2640,
+    "y": 180,
+    "wires": [
+      [
+        "6240c1d88df2b7a9",
+        "4f8afca32e8a0176"
+      ]
+    ]
+  },
+  {
+    "id": "56a15c55bd0f9b75",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Adiciona Temperatura",
+    "func": "let value = msg.payload;\nmsg.payload = {\n    \"tipo\": \"temperatura\",\n    \"valor\": value,\n    \"time\": new Date().toISOString() \n};\nmsg.operation = \"insertOne\"\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 840,
+    "y": 200,
+    "wires": [
+      [
+        "e16949ad8735e075",
+        "2df76ecfde7a77ae"
+      ]
+    ]
+  },
+  {
+    "id": "30c828fb44389990",
+    "type": "inject",
+    "z": "7f653c540a8ced87",
+    "name": "Trigger",
+    "props": [],
+    "repeat": "5",
+    "crontab": "",
+    "once": false,
+    "onceDelay": 0.1,
+    "topic": "",
+    "x": 1940,
+    "y": 800,
+    "wires": [
+      [
+        "741f005670c68e67",
+        "e37ba7d2c1a42b15",
+        "7e13855b800a2e08",
+        "7b3043c536bcaacb",
+        "0327f0844fa5469f",
+        "7161fc3f74a325bf",
+        "6fd715b5f9c5372c"
+      ]
+    ]
+  },
+  {
+    "id": "e37ba7d2c1a42b15",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Encontrar Temperatura",
+    "func": "msg.payload=[{tipo: \"temperatura\"}];\nmsg.operation= \"find\";\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 2190,
+    "y": 180,
+    "wires": [
+      [
+        "e7d8395a3a1d0c48"
+      ]
+    ]
+  },
+  {
+    "id": "92c16ceb1b6dde19",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Adiciona Humidade",
+    "func": "let value = msg.payload;\nmsg.payload = {\n    \"tipo\": \"humidade\",\n    \"valor\": value,\n    \"time\": new Date().toISOString() \n};\nmsg.operation = \"insertOne\"\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 830,
+    "y": 260,
+    "wires": [
+      [
+        "e16949ad8735e075",
+        "2df76ecfde7a77ae"
+      ]
+    ]
+  },
+  {
+    "id": "6fd715b5f9c5372c",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Encontrar Humidade",
+    "func": "msg.payload=[{tipo: \"humidade\"}];\nmsg.operation= \"find\";\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 2190,
+    "y": 320,
+    "wires": [
+      [
+        "af3658301e6e4b7b"
+      ]
+    ]
+  },
+  {
+    "id": "458319c6c45b4189",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Seleciona Humidade",
+    "func": "// Skip empty database results.\nif (!Array.isArray(msg.payload) || msg.payload.length === 0) return null;\n// Supondo que msg.payload contenha um array de objetos\nlet objetos = msg.payload;\nlet ultimoObjeto = objetos[objetos.length - 1];\nmsg.payload = ultimoObjeto.valor;\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 2640,
+    "y": 320,
+    "wires": [
+      [
+        "57491a67c3a1a385",
+        "76331fd9675da3e4"
+      ]
+    ]
+  },
+  {
+    "id": "af3658301e6e4b7b",
+    "type": "mongodb4",
+    "z": "7f653c540a8ced87",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "Find",
+    "x": 2440,
+    "y": 320,
+    "wires": [
+      [
+        "458319c6c45b4189"
+      ]
+    ]
+  },
+  {
+    "id": "7161fc3f74a325bf",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Encontrar Luminosidade",
+    "func": "msg.payload=[{tipo: \"luminosidade\"}];\nmsg.operation= \"find\";\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 2200,
+    "y": 460,
+    "wires": [
+      [
+        "eac72e679d40e18b"
+      ]
+    ]
+  },
+  {
+    "id": "741f005670c68e67",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Encontrar Infrared",
+    "func": "msg.payload=[{tipo: \"infrared\"}];\nmsg.operation= \"find\";\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 2180,
+    "y": 600,
+    "wires": [
+      [
+        "9ec7582d23c45cb8"
+      ]
+    ]
+  },
+  {
+    "id": "cbd046f7c94dc654",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Encontra Distancia Frontal",
+    "func": "msg.payload=[{tipo: \"frontal\"}];\nmsg.operation= \"find\";\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 2500,
+    "y": 1280,
+    "wires": [
+      [
+        "032c17168db9fe07"
+      ]
+    ]
+  },
+  {
+    "id": "0327f0844fa5469f",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Encontra Exposição",
+    "func": "msg.payload=[{tipo: \"exposicao\"}];\nmsg.operation= \"find\";\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 2190,
+    "y": 740,
+    "wires": [
+      [
+        "443d1dbe6a634418"
+      ]
+    ]
+  },
+  {
+    "id": "a66c8d5a91cfd3e5",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Encontra Distancia Traseira",
+    "func": "msg.payload=[{tipo: \"traseira\"}];\nmsg.operation= \"find\";\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 2500,
+    "y": 1360,
+    "wires": [
+      [
+        "e7ce7491bc46368a"
+      ]
+    ]
+  },
+  {
+    "id": "eac72e679d40e18b",
+    "type": "mongodb4",
+    "z": "7f653c540a8ced87",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "Find",
+    "x": 2440,
+    "y": 460,
+    "wires": [
+      [
+        "f9662b88bf029c8c"
+      ]
+    ]
+  },
+  {
+    "id": "9ec7582d23c45cb8",
+    "type": "mongodb4",
+    "z": "7f653c540a8ced87",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "Find",
+    "x": 2440,
+    "y": 600,
+    "wires": [
+      [
+        "2c6e7dc2a3eec054"
+      ]
+    ]
+  },
+  {
+    "id": "443d1dbe6a634418",
+    "type": "mongodb4",
+    "z": "7f653c540a8ced87",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "Find",
+    "x": 2440,
+    "y": 740,
+    "wires": [
+      [
+        "17dd2a13d839e85e"
+      ]
+    ]
+  },
+  {
+    "id": "032c17168db9fe07",
+    "type": "mongodb4",
+    "z": "7f653c540a8ced87",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "Find",
+    "x": 2750,
+    "y": 1280,
+    "wires": [
+      [
+        "a471f724075dd086"
+      ]
+    ]
+  },
+  {
+    "id": "e7ce7491bc46368a",
+    "type": "mongodb4",
+    "z": "7f653c540a8ced87",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "Find",
+    "x": 2750,
+    "y": 1360,
+    "wires": [
+      [
+        "7cea469fc3b1c71c"
+      ]
+    ]
+  },
+  {
+    "id": "f9662b88bf029c8c",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Seleciona Luminosidade",
+    "func": "// Skip empty database results.\nif (!Array.isArray(msg.payload) || msg.payload.length === 0) return null;\n// Supondo que msg.payload contenha um array de objetos\nlet objetos = msg.payload;\nlet ultimoObjeto = objetos[objetos.length - 1];\nmsg.payload = ultimoObjeto.valor;\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 2650,
+    "y": 460,
+    "wires": [
+      [
+        "0b3ea5e0bdc3d901",
+        "9ff06eada649eeae"
+      ]
+    ]
+  },
+  {
+    "id": "2c6e7dc2a3eec054",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Seleciona Infrared",
+    "func": "// Skip empty database results.\nif (!Array.isArray(msg.payload) || msg.payload.length === 0) return null;\n// Supondo que msg.payload contenha um array de objetos\nlet objetos = msg.payload;\nlet ultimoObjeto = objetos[objetos.length - 1];\nmsg.payload = ultimoObjeto.valor;\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 2630,
+    "y": 600,
+    "wires": [
+      [
+        "3f715408b2911207",
+        "832ca47bed3a8629"
+      ]
+    ]
+  },
+  {
+    "id": "17dd2a13d839e85e",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Seleciona Exposição",
+    "func": "// Skip empty database results.\nif (!Array.isArray(msg.payload) || msg.payload.length === 0) return null;\n// Supondo que msg.payload contenha um array de objetos\nlet objetos = msg.payload;\nlet ultimoObjeto = objetos[objetos.length - 1];\nmsg.payload = ultimoObjeto.valor;\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 2640,
+    "y": 740,
+    "wires": [
+      [
+        "a28d958f7015d4d1",
+        "087cc8a5c5762f13"
+      ]
+    ]
+  },
+  {
+    "id": "a471f724075dd086",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Seleciona Distancia Frontal",
+    "func": "// Skip empty database results.\nif (!Array.isArray(msg.payload) || msg.payload.length === 0) return null;\n// Supondo que msg.payload contenha um array de objetos\nlet objetos = msg.payload;\nlet ultimoObjeto = objetos[objetos.length - 1];\nmsg.payload = ultimoObjeto.valor;\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 2980,
+    "y": 1280,
+    "wires": [
+      [
+        "d552683a33e80b7c",
+        "b97cf3fa365d3736"
+      ]
+    ]
+  },
+  {
+    "id": "7cea469fc3b1c71c",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Seleciona Distancia Traseira",
+    "func": "// Skip empty database results.\nif (!Array.isArray(msg.payload) || msg.payload.length === 0) return null;\n// Supondo que msg.payload contenha um array de objetos\nlet objetos = msg.payload;\nlet ultimoObjeto = objetos[objetos.length - 1];\nmsg.payload = ultimoObjeto.valor;\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 2980,
+    "y": 1360,
+    "wires": [
+      [
+        "b3478fa263b86be4",
+        "9f30d69b15fde63b"
+      ]
+    ]
+  },
+  {
+    "id": "febaccde36d679e9",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Adiciona Luminosidade",
+    "func": "let value = msg.payload;\nmsg.payload = {\n    \"tipo\": \"luminosidade\",\n    \"valor\": value,\n    \"time\": new Date().toISOString() \n};\nmsg.operation = \"insertOne\"\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 850,
+    "y": 320,
+    "wires": [
+      [
+        "e16949ad8735e075",
+        "2df76ecfde7a77ae"
+      ]
+    ]
+  },
+  {
+    "id": "03e2e78a9bd82a70",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Adiciona IF",
+    "func": "let value = msg.payload;\nmsg.payload = {\n    \"tipo\": \"infrared\",\n    \"valor\": value,\n    \"time\": new Date().toISOString() \n};\nmsg.operation = \"insertOne\"\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 810,
+    "y": 380,
+    "wires": [
+      [
+        "e16949ad8735e075",
+        "2df76ecfde7a77ae"
+      ]
+    ]
+  },
+  {
+    "id": "f42bc58c4d5af8b7",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Adiciona Exposição",
+    "func": "let value = msg.payload;\nmsg.payload = {\n    \"tipo\": \"exposicao\",\n    \"valor\": value,\n    \"time\": new Date().toISOString() \n};\nmsg.operation = \"insertOne\"\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 840,
+    "y": 440,
+    "wires": [
+      [
+        "e16949ad8735e075",
+        "2df76ecfde7a77ae"
+      ]
+    ]
+  },
+  {
+    "id": "b6af0fd6485b4517",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Adiciona DistanciaF",
+    "func": "let value = msg.payload;\nmsg.payload = {\n    \"tipo\": \"frontal\",\n    \"valor\": value,\n    \"time\": new Date().toISOString() \n};\nmsg.operation = \"insertOne\"\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 840,
+    "y": 780,
+    "wires": [
+      [
+        "74e704b43d22b106",
+        "907ab766b787943e"
+      ]
+    ]
+  },
+  {
+    "id": "a277f33617c05af9",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Adiciona DistanciaT",
+    "func": "let value = msg.payload;\nmsg.payload = {\n    \"tipo\": \"traseira\",\n    \"valor\": value,\n    \"time\": new Date().toISOString() \n};\nmsg.operation = \"insertOne\"\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 840,
+    "y": 840,
+    "wires": [
+      [
+        "74e704b43d22b106",
+        "907ab766b787943e"
+      ]
+    ]
+  },
+  {
+    "id": "82269078a8fdba20",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Grafico Temperatura",
+    "func": "// Supondo que msg.payload contenha um array de objetos\nlet data = msg.payload.map(item => {\n    return {\n        x: new Date(item.time).getTime(), // Converte o campo time para timestamp\n        y: item.valor // Usa o campo temperatura para o eixo y\n    };\n});\n\nmsg.payload = [{\n    series: [\"Temperatura\"],\n    data: [data],\n    labels: data.map(d => new Date(d.x).toLocaleString()) // Converte timestamp para string legível\n}];\n\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1600,
+    "y": 2340,
+    "wires": [
+      [
+        "cea3cee9804b2ad7"
+      ]
+    ]
+  },
+  {
+    "id": "2685e69b0b66d8e3",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Grafico Humidade",
+    "func": "// Supondo que msg.payload contenha um array de objetos\nlet data = msg.payload.map(item => {\n    return {\n        x: new Date(item.time).getTime(), // Converte o campo time para timestamp\n        y: item.valor // Usa o campo temperatura para o eixo y\n    };\n});\n\nmsg.payload = [{\n    series: [\"Humidade\"],\n    data: [data],\n    labels: data.map(d => new Date(d.x).toLocaleString()) // Converte timestamp para string legível\n}];\n\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1590,
+    "y": 2380,
+    "wires": [
+      [
+        "176ff3d08f18cae9"
+      ]
+    ]
+  },
+  {
+    "id": "10b4db2deeb9793e",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Grafico Luminosidade",
+    "func": "// Supondo que msg.payload contenha um array de objetos\nlet data = msg.payload.map(item => {\n    return {\n        x: new Date(item.time).getTime(), // Converte o campo time para timestamp\n        y: item.valor // Usa o campo temperatura para o eixo y\n    };\n});\n\nmsg.payload = [{\n    series: [\"Luminosidade\"],\n    data: [data],\n    labels: data.map(d => new Date(d.x).toLocaleString()) // Converte timestamp para string legível\n}];\n\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1600,
+    "y": 2420,
+    "wires": [
+      [
+        "c8a13d94f3c07ea3"
+      ]
+    ]
+  },
+  {
+    "id": "a48cc59e847408b5",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Grafico InfraRed",
+    "func": "// Supondo que msg.payload contenha um array de objetos\nlet data = msg.payload.map(item => {\n    return {\n        x: new Date(item.time).getTime(), // Converte o campo time para timestamp\n        y: item.valor // Usa o campo temperatura para o eixo y\n    };\n});\n\nmsg.payload = [{\n    series: [\"InfraRed\"],\n    data: [data],\n    labels: data.map(d => new Date(d.x).toLocaleString()) // Converte timestamp para string legível\n}];\n\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1580,
+    "y": 2460,
+    "wires": [
+      [
+        "fb129484a61b38cb"
+      ]
+    ]
+  },
+  {
+    "id": "cf8ce91cd8a943d2",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Grafico Exposição",
+    "func": "// Supondo que msg.payload contenha um array de objetos\nlet data = msg.payload.map(item => {\n    return {\n        x: new Date(item.time).getTime(), // Converte o campo time para timestamp\n        y: item.valor // Usa o campo temperatura para o eixo y\n    };\n});\n\nmsg.payload = [{\n    series: [\"Exposição\"],\n    data: [data],\n    labels: data.map(d => new Date(d.x).toLocaleString()) // Converte timestamp para string legível\n}];\n\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1590,
+    "y": 2500,
+    "wires": [
+      [
+        "74e2fe1b2d8d999a"
+      ]
+    ]
+  },
+  {
+    "id": "6240c1d88df2b7a9",
+    "type": "switch",
+    "z": "7f653c540a8ced87",
+    "name": "",
+    "property": "payload",
+    "propertyType": "msg",
+    "rules": [
+      {
+        "t": "gt",
+        "v": "40",
+        "vt": "num"
+      },
+      {
+        "t": "lt",
+        "v": "5",
+        "vt": "num"
+      }
+    ],
+    "checkall": "true",
+    "repair": false,
+    "outputs": 2,
+    "x": 2890,
+    "y": 180,
+    "wires": [
+      [
+        "ad337df8c99f9c45"
+      ],
+      [
+        "059f2fe0595e3155"
+      ]
+    ]
+  },
+  {
+    "id": "ad337df8c99f9c45",
+    "type": "ui_toast",
+    "z": "7f653c540a8ced87",
+    "position": "top right",
+    "displayTime": "5",
+    "highlight": "red",
+    "sendall": true,
+    "outputs": 0,
+    "ok": "OK",
+    "cancel": "",
+    "raw": false,
+    "className": "",
+    "topic": "A Temperatura está alta",
+    "name": "Temperatura Alta",
+    "x": 3090,
+    "y": 160,
+    "wires": []
+  },
+  {
+    "id": "059f2fe0595e3155",
+    "type": "ui_toast",
+    "z": "7f653c540a8ced87",
+    "position": "top right",
+    "displayTime": "5",
+    "highlight": "red",
+    "sendall": true,
+    "outputs": 0,
+    "ok": "OK",
+    "cancel": "",
+    "raw": false,
+    "className": "",
+    "topic": "A Temperatura está baixa",
+    "name": "Temperatura Baixa",
+    "x": 3090,
+    "y": 200,
+    "wires": []
+  },
+  {
+    "id": "57491a67c3a1a385",
+    "type": "switch",
+    "z": "7f653c540a8ced87",
+    "name": "",
+    "property": "payload",
+    "propertyType": "msg",
+    "rules": [
+      {
+        "t": "gt",
+        "v": "92",
+        "vt": "num"
+      },
+      {
+        "t": "lt",
+        "v": "20",
+        "vt": "num"
+      }
+    ],
+    "checkall": "true",
+    "repair": false,
+    "outputs": 2,
+    "x": 2890,
+    "y": 320,
+    "wires": [
+      [
+        "6fadee9e94179c01"
+      ],
+      [
+        "f3ccfe07d49b4dab"
+      ]
+    ]
+  },
+  {
+    "id": "6fadee9e94179c01",
+    "type": "ui_toast",
+    "z": "7f653c540a8ced87",
+    "position": "top right",
+    "displayTime": "5",
+    "highlight": "red",
+    "sendall": true,
+    "outputs": 0,
+    "ok": "OK",
+    "cancel": "",
+    "raw": false,
+    "className": "",
+    "topic": "A Humidade está alta",
+    "name": "Humidade Alta",
+    "x": 3080,
+    "y": 300,
+    "wires": []
+  },
+  {
+    "id": "f3ccfe07d49b4dab",
+    "type": "ui_toast",
+    "z": "7f653c540a8ced87",
+    "position": "top right",
+    "displayTime": "5",
+    "highlight": "red",
+    "sendall": true,
+    "outputs": 0,
+    "ok": "OK",
+    "cancel": "",
+    "raw": false,
+    "className": "",
+    "topic": "A Humidade está baixa",
+    "name": "Humidade baixa",
+    "x": 3080,
+    "y": 340,
+    "wires": []
+  },
+  {
+    "id": "b3478fa263b86be4",
+    "type": "switch",
+    "z": "7f653c540a8ced87",
+    "name": "",
+    "property": "payload",
+    "propertyType": "msg",
+    "rules": [
+      {
+        "t": "lt",
+        "v": "20",
+        "vt": "num"
+      }
+    ],
+    "checkall": "true",
+    "repair": false,
+    "outputs": 1,
+    "x": 3270,
+    "y": 1360,
+    "wires": [
+      [
+        "2c21608bb0e2cd7b"
+      ]
+    ]
+  },
+  {
+    "id": "2c21608bb0e2cd7b",
+    "type": "ui_toast",
+    "z": "7f653c540a8ced87",
+    "position": "top right",
+    "displayTime": "5",
+    "highlight": "red",
+    "sendall": true,
+    "outputs": 0,
+    "ok": "OK",
+    "cancel": "",
+    "raw": false,
+    "className": "",
+    "topic": "Distância Traseira muito curta",
+    "name": "Distancia Traseira",
+    "x": 3510,
+    "y": 1360,
+    "wires": []
+  },
+  {
+    "id": "d552683a33e80b7c",
+    "type": "switch",
+    "z": "7f653c540a8ced87",
+    "name": "",
+    "property": "payload",
+    "propertyType": "msg",
+    "rules": [
+      {
+        "t": "lt",
+        "v": "20",
+        "vt": "num"
+      }
+    ],
+    "checkall": "true",
+    "repair": false,
+    "outputs": 1,
+    "x": 3270,
+    "y": 1280,
+    "wires": [
+      [
+        "636b2c01f0392cac"
+      ]
+    ]
+  },
+  {
+    "id": "636b2c01f0392cac",
+    "type": "ui_toast",
+    "z": "7f653c540a8ced87",
+    "position": "top right",
+    "displayTime": "5",
+    "highlight": "red",
+    "sendall": true,
+    "outputs": 0,
+    "ok": "OK",
+    "cancel": "",
+    "raw": false,
+    "className": "",
+    "topic": "Distância Frontal muito curta",
+    "name": "Distancia Frontal",
+    "x": 3510,
+    "y": 1280,
+    "wires": []
+  },
+  {
+    "id": "a28d958f7015d4d1",
+    "type": "switch",
+    "z": "7f653c540a8ced87",
+    "name": "",
+    "property": "payload",
+    "propertyType": "msg",
+    "rules": [
+      {
+        "t": "gt",
+        "v": "500",
+        "vt": "num"
+      }
+    ],
+    "checkall": "true",
+    "repair": false,
+    "outputs": 1,
+    "x": 2890,
+    "y": 740,
+    "wires": [
+      [
+        "9611dc197483cca2"
+      ]
+    ]
+  },
+  {
+    "id": "9611dc197483cca2",
+    "type": "ui_toast",
+    "z": "7f653c540a8ced87",
+    "position": "top right",
+    "displayTime": "5",
+    "highlight": "red",
+    "sendall": true,
+    "outputs": 0,
+    "ok": "OK",
+    "cancel": "",
+    "raw": false,
+    "className": "",
+    "topic": "Alta exposição",
+    "name": "Exposição",
+    "x": 3070,
+    "y": 740,
+    "wires": []
+  },
+  {
+    "id": "3f715408b2911207",
+    "type": "switch",
+    "z": "7f653c540a8ced87",
+    "name": "",
+    "property": "payload",
+    "propertyType": "msg",
+    "rules": [
+      {
+        "t": "gt",
+        "v": "1000",
+        "vt": "num"
+      }
+    ],
+    "checkall": "true",
+    "repair": false,
+    "outputs": 1,
+    "x": 2890,
+    "y": 600,
+    "wires": [
+      [
+        "2803d83b77cd5c8a"
+      ]
+    ]
+  },
+  {
+    "id": "2803d83b77cd5c8a",
+    "type": "ui_toast",
+    "z": "7f653c540a8ced87",
+    "position": "top right",
+    "displayTime": "5",
+    "highlight": "red",
+    "sendall": true,
+    "outputs": 0,
+    "ok": "OK",
+    "cancel": "",
+    "raw": false,
+    "className": "",
+    "topic": "Alta incidencia de InfraRed",
+    "name": "InfraRed Alta",
+    "x": 3070,
+    "y": 600,
+    "wires": []
+  },
+  {
+    "id": "0b3ea5e0bdc3d901",
+    "type": "switch",
+    "z": "7f653c540a8ced87",
+    "name": "",
+    "property": "payload",
+    "propertyType": "msg",
+    "rules": [
+      {
+        "t": "gt",
+        "v": "1500",
+        "vt": "num"
+      }
+    ],
+    "checkall": "true",
+    "repair": false,
+    "outputs": 1,
+    "x": 2890,
+    "y": 460,
+    "wires": [
+      [
+        "1bd6a7c239565396"
+      ]
+    ]
+  },
+  {
+    "id": "1bd6a7c239565396",
+    "type": "ui_toast",
+    "z": "7f653c540a8ced87",
+    "position": "top right",
+    "displayTime": "5",
+    "highlight": "red",
+    "sendall": true,
+    "outputs": 0,
+    "ok": "OK",
+    "cancel": "",
+    "raw": false,
+    "className": "",
+    "topic": "Luminosidade Alta",
+    "name": "Luminosidade Alta",
+    "x": 3090,
+    "y": 460,
+    "wires": []
+  },
+  {
+    "id": "f74af41a490b241b",
+    "type": "mqtt in",
+    "z": "7f653c540a8ced87",
+    "name": "",
+    "topic": "/your-unique-lab-robot/Chuva",
+    "qos": "2",
+    "datatype": "auto-detect",
+    "broker": "268acf4a8432691b",
+    "nl": false,
+    "rap": true,
+    "rh": 0,
+    "inputs": 0,
+    "x": 360,
+    "y": 500,
+    "wires": [
+      [
+        "c842ceba09014668"
+      ]
+    ]
+  },
+  {
+    "id": "096649aa89284bc0",
+    "type": "mqtt in",
+    "z": "7f653c540a8ced87",
+    "name": "",
+    "topic": "/your-unique-lab-robot/Ar",
+    "qos": "2",
+    "datatype": "auto-detect",
+    "broker": "268acf4a8432691b",
+    "nl": false,
+    "rap": true,
+    "rh": 0,
+    "inputs": 0,
+    "x": 340,
+    "y": 560,
+    "wires": [
+      [
+        "5a4044f4e6f65e6e"
+      ]
+    ]
+  },
+  {
+    "id": "c842ceba09014668",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Adiciona Chuva",
+    "func": "let value = msg.payload;\nmsg.payload = {\n    \"tipo\": \"chuva\",\n    \"valor\": value,\n    \"time\": new Date().toISOString() \n};\nmsg.operation = \"insertOne\"\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 820,
+    "y": 500,
+    "wires": [
+      [
+        "e16949ad8735e075",
+        "2df76ecfde7a77ae"
+      ]
+    ]
+  },
+  {
+    "id": "5a4044f4e6f65e6e",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Adiciona Ar",
+    "func": "let value = msg.payload;\nmsg.payload = {\n    \"tipo\": \"ar\",\n    \"valor\": value,\n    \"time\": new Date().toISOString() \n};\nmsg.operation = \"insertOne\"\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 810,
+    "y": 560,
+    "wires": [
+      [
+        "e16949ad8735e075",
+        "2df76ecfde7a77ae"
+      ]
+    ]
+  },
+  {
+    "id": "7b3043c536bcaacb",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Encontra Chuva",
+    "func": "msg.payload=[{tipo: \"chuva\"}];\nmsg.operation= \"find\";\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 2170,
+    "y": 880,
+    "wires": [
+      [
+        "613e6c319074dd61"
+      ]
+    ]
+  },
+  {
+    "id": "7e13855b800a2e08",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Encontra Ar",
+    "func": "msg.payload=[{tipo: \"ar\"}];\nmsg.operation= \"find\";\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 2160,
+    "y": 1020,
+    "wires": [
+      [
+        "ed49914ca1d48ffa"
+      ]
+    ]
+  },
+  {
+    "id": "613e6c319074dd61",
+    "type": "mongodb4",
+    "z": "7f653c540a8ced87",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "Find",
+    "x": 2440,
+    "y": 880,
+    "wires": [
+      [
+        "10ee84957f1a54de"
+      ]
+    ]
+  },
+  {
+    "id": "ed49914ca1d48ffa",
+    "type": "mongodb4",
+    "z": "7f653c540a8ced87",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "Find",
+    "x": 2440,
+    "y": 1020,
+    "wires": [
+      [
+        "98111232c9117e4e"
+      ]
+    ]
+  },
+  {
+    "id": "10ee84957f1a54de",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Seleciona Chuva",
+    "func": "// Skip empty database results.\nif (!Array.isArray(msg.payload) || msg.payload.length === 0) return null;\n// Supondo que msg.payload contenha um array de objetos\nlet objetos = msg.payload;\nlet ultimoObjeto = objetos[objetos.length - 1];\nlet valor = ultimoObjeto.valor;\n\n// Alterna o valor entre 0 e 1\nif (valor === 1) {\n    msg.payload = 0;\n} else if (valor === 0) {\n    msg.payload = 1;\n}\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 2630,
+    "y": 880,
+    "wires": [
+      [
+        "20c5f3a6ee2b37c7",
+        "28fc8d410825088a"
+      ]
+    ]
+  },
+  {
+    "id": "74112383374a550e",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Grafico Chuva",
+    "func": "// Supondo que msg.payload contenha um array de objetos\nlet data = msg.payload.map(item => {\n    return {\n        x: new Date(item.time).getTime(), // Converte o campo time para timestamp\n        y: item.valor // Usa o campo temperatura para o eixo y\n    };\n});\n\nmsg.payload = [{\n    series: [\"Chuva\"],\n    data: [data],\n    labels: data.map(d => new Date(d.x).toLocaleString()) // Converte timestamp para string legível\n}];\n\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1580,
+    "y": 2540,
+    "wires": [
+      [
+        "39e1f86b2167a1c4"
+      ]
+    ]
+  },
+  {
+    "id": "98111232c9117e4e",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Seleciona Ar",
+    "func": "// Skip empty database results.\nif (!Array.isArray(msg.payload) || msg.payload.length === 0) return null;\n// Supondo que msg.payload contenha um array de objetos\nlet objetos = msg.payload;\nlet ultimoObjeto = objetos[objetos.length - 1];\nmsg.payload = ultimoObjeto.valor;\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 2610,
+    "y": 1020,
+    "wires": [
+      [
+        "61818ae7853ec5d4",
+        "36710c5498b9b45c"
+      ]
+    ]
+  },
+  {
+    "id": "8aa2e84a4b4c79be",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Grafico Ar",
+    "func": "// Supondo que msg.payload contenha um array de objetos\nlet data = msg.payload.map(item => {\n    return {\n        x: new Date(item.time).getTime(), // Converte o campo time para timestamp\n        y: item.valor // Usa o campo temperatura para o eixo y\n    };\n});\n\nmsg.payload = [{\n    series: [\"Ar\"],\n    data: [data],\n    labels: data.map(d => new Date(d.x).toLocaleString()) // Converte timestamp para string legível\n}];\n\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1560,
+    "y": 2580,
+    "wires": [
+      [
+        "21c6bdc8121d2571"
+      ]
+    ]
+  },
+  {
+    "id": "2cb23f88df619cab",
+    "type": "mqtt in",
+    "z": "7f653c540a8ced87",
+    "name": "",
+    "topic": "/your-unique-lab-robot/Velocidade",
+    "qos": "2",
+    "datatype": "auto-detect",
+    "broker": "268acf4a8432691b",
+    "nl": false,
+    "rap": true,
+    "rh": 0,
+    "inputs": 0,
+    "x": 370,
+    "y": 920,
+    "wires": [
+      [
+        "cb0feb38dd2c1398"
+      ]
+    ]
+  },
+  {
+    "id": "2fe1a06cf96865f7",
+    "type": "mqtt in",
+    "z": "7f653c540a8ced87",
+    "name": "",
+    "topic": "/your-unique-lab-robot/Inclinacao",
+    "qos": "2",
+    "datatype": "auto-detect",
+    "broker": "268acf4a8432691b",
+    "nl": false,
+    "rap": true,
+    "rh": 0,
+    "inputs": 0,
+    "x": 370,
+    "y": 980,
+    "wires": [
+      [
+        "3153d7f4fd31d9eb"
+      ]
+    ]
+  },
+  {
+    "id": "cb0feb38dd2c1398",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Adiciona Velocidade",
+    "func": "let value = msg.payload;\nmsg.payload = {\n    \"tipo\": \"velocidade\",\n    \"valor\": value,\n    \"time\": new Date().toISOString() \n};\nmsg.operation = \"insertOne\"\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 840,
+    "y": 920,
+    "wires": [
+      [
+        "74e704b43d22b106",
+        "907ab766b787943e"
+      ]
+    ]
+  },
+  {
+    "id": "3153d7f4fd31d9eb",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Adiciona Inclinação",
+    "func": "let value = msg.payload;\nmsg.payload = {\n    \"tipo\": \"inclinacao\",\n    \"valor\": value,\n    \"time\": new Date().toISOString() \n};\nmsg.operation = \"insertOne\"\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 830,
+    "y": 980,
+    "wires": [
+      [
+        "74e704b43d22b106",
+        "907ab766b787943e"
+      ]
+    ]
+  },
+  {
+    "id": "b1840c3ac8784c42",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Encontra Velocidade",
+    "func": "msg.payload=[{tipo: \"velocidade\"}];\nmsg.operation= \"find\";\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 2480,
+    "y": 1440,
+    "wires": [
+      [
+        "90dfa25f9be83083"
+      ]
+    ]
+  },
+  {
+    "id": "125bcab1725f5502",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Encontra Inclinação",
+    "func": "msg.payload=[{tipo: \"inclinacao\"}];\nmsg.operation= \"find\";\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 2480,
+    "y": 1520,
+    "wires": [
+      [
+        "2088f2d64025ce11"
+      ]
+    ]
+  },
+  {
+    "id": "90dfa25f9be83083",
+    "type": "mongodb4",
+    "z": "7f653c540a8ced87",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "Find",
+    "x": 2750,
+    "y": 1440,
+    "wires": [
+      [
+        "295990fa6a230792"
+      ]
+    ]
+  },
+  {
+    "id": "2088f2d64025ce11",
+    "type": "mongodb4",
+    "z": "7f653c540a8ced87",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "Find",
+    "x": 2750,
+    "y": 1520,
+    "wires": [
+      [
+        "c22609719a484d22"
+      ]
+    ]
+  },
+  {
+    "id": "295990fa6a230792",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Seleciona Velocidade",
+    "func": "// Skip empty database results.\nif (!Array.isArray(msg.payload) || msg.payload.length === 0) return null;\n// Supondo que msg.payload contenha um array de objetos\nlet objetos = msg.payload;\nlet ultimoObjeto = objetos[objetos.length - 1];\nmsg.payload = ultimoObjeto.valor;\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 2960,
+    "y": 1440,
+    "wires": [
+      [
+        "7a49eca4cef3bfde"
+      ]
+    ]
+  },
+  {
+    "id": "c22609719a484d22",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Seleciona Inclinação",
+    "func": "// Skip empty database results.\nif (!Array.isArray(msg.payload) || msg.payload.length === 0) return null;\n// Supondo que msg.payload contenha um array de objetos\nlet objetos = msg.payload;\nlet ultimoObjeto = objetos[objetos.length - 1];\nmsg.payload = ultimoObjeto.valor;\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 2960,
+    "y": 1520,
+    "wires": [
+      [
+        "918ac3ee69e95ada"
+      ]
+    ]
+  },
+  {
+    "id": "20c5f3a6ee2b37c7",
+    "type": "switch",
+    "z": "7f653c540a8ced87",
+    "name": "",
+    "property": "payload",
+    "propertyType": "msg",
+    "rules": [
+      {
+        "t": "eq",
+        "v": "0",
+        "vt": "num"
+      },
+      {
+        "t": "eq",
+        "v": "1",
+        "vt": "num"
+      }
+    ],
+    "checkall": "true",
+    "repair": false,
+    "outputs": 2,
+    "x": 2890,
+    "y": 880,
+    "wires": [
+      [
+        "1855aafde92744e7"
+      ],
+      [
+        "5ba8b99f80972677"
+      ]
+    ]
+  },
+  {
+    "id": "1855aafde92744e7",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "NADA DETETADO",
+    "func": "\nmsg.payload = \"NADA DETETADO\"\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 3090,
+    "y": 860,
+    "wires": [
+      [
+        "94a616d9b4b112ca"
+      ]
+    ]
+  },
+  {
+    "id": "5ba8b99f80972677",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "AGUA DETETADA",
+    "func": "\nmsg.payload = \"AGUA DETETADA\"\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 3090,
+    "y": 900,
+    "wires": [
+      [
+        "94a616d9b4b112ca"
+      ]
+    ]
+  },
+  {
+    "id": "94a616d9b4b112ca",
+    "type": "ui_text",
+    "z": "7f653c540a8ced87",
+    "group": "eb16ad6afd120216",
+    "order": 8,
+    "width": 5,
+    "height": 2,
+    "name": "",
+    "label": "Sensor",
+    "format": "{{msg.payload}}",
+    "layout": "col-center",
+    "className": "",
+    "style": false,
+    "font": "",
+    "fontSize": 16,
+    "color": "#000000",
+    "x": 3320,
+    "y": 880,
+    "wires": []
+  },
+  {
+    "id": "d5109cb3dc8c5ab6",
+    "type": "ui_text",
+    "z": "7f653c540a8ced87",
+    "group": "c84845bbe6aed1eb",
+    "order": 8,
+    "width": 5,
+    "height": 2,
+    "name": "",
+    "label": "Poluição do Ar",
+    "format": "{{msg.payload}}",
+    "layout": "col-center",
+    "className": "",
+    "style": false,
+    "font": "",
+    "fontSize": 16,
+    "color": "#000000",
+    "x": 3340,
+    "y": 1020,
+    "wires": []
+  },
+  {
+    "id": "61818ae7853ec5d4",
+    "type": "switch",
+    "z": "7f653c540a8ced87",
+    "name": "",
+    "property": "payload",
+    "propertyType": "msg",
+    "rules": [
+      {
+        "t": "lte",
+        "v": "49",
+        "vt": "num"
+      },
+      {
+        "t": "btwn",
+        "v": "50",
+        "vt": "num",
+        "v2": "149",
+        "v2t": "num"
+      },
+      {
+        "t": "gte",
+        "v": "150",
+        "vt": "num"
+      }
+    ],
+    "checkall": "true",
+    "repair": false,
+    "outputs": 3,
+    "x": 2890,
+    "y": 1020,
+    "wires": [
+      [
+        "5d687d67c7e589d7"
+      ],
+      [
+        "6c7c9bd607e700b9"
+      ],
+      [
+        "2921caa048b646cc"
+      ]
+    ]
+  },
+  {
+    "id": "5d687d67c7e589d7",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "BAIXA",
+    "func": "\nmsg.payload = \"BAIXA\"\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 3050,
+    "y": 980,
+    "wires": [
+      [
+        "d5109cb3dc8c5ab6"
+      ]
+    ]
+  },
+  {
+    "id": "6c7c9bd607e700b9",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "MEDIA",
+    "func": "\nmsg.payload = \"MEDIA\"\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 3050,
+    "y": 1020,
+    "wires": [
+      [
+        "d5109cb3dc8c5ab6"
+      ]
+    ]
+  },
+  {
+    "id": "2921caa048b646cc",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "ALTA",
+    "func": "\nmsg.payload = \"ALTA\"\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 3050,
+    "y": 1060,
+    "wires": [
+      [
+        "d5109cb3dc8c5ab6"
+      ]
+    ]
+  },
+  {
+    "id": "e16949ad8735e075",
+    "type": "mongodb4",
+    "z": "7f653c540a8ced87",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "",
+    "x": 1190,
+    "y": 380,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "4f8afca32e8a0176",
+    "type": "link out",
+    "z": "7f653c540a8ced87",
+    "name": "link out 1",
+    "mode": "link",
+    "links": [
+      "2acd316afde3065c"
+    ],
+    "x": 2855,
+    "y": 140,
+    "wires": []
+  },
+  {
+    "id": "cea3cee9804b2ad7",
+    "type": "link out",
+    "z": "7f653c540a8ced87",
+    "name": "link out 2",
+    "mode": "link",
+    "links": [
+      "4d4e51ef83722019"
+    ],
+    "x": 1755,
+    "y": 2340,
+    "wires": []
+  },
+  {
+    "id": "76331fd9675da3e4",
+    "type": "link out",
+    "z": "7f653c540a8ced87",
+    "name": "link out 3",
+    "mode": "link",
+    "links": [
+      "6338fcbc305318fa"
+    ],
+    "x": 2855,
+    "y": 280,
+    "wires": []
+  },
+  {
+    "id": "176ff3d08f18cae9",
+    "type": "link out",
+    "z": "7f653c540a8ced87",
+    "name": "link out 4",
+    "mode": "link",
+    "links": [
+      "628539a533627940"
+    ],
+    "x": 1755,
+    "y": 2380,
+    "wires": []
+  },
+  {
+    "id": "9ff06eada649eeae",
+    "type": "link out",
+    "z": "7f653c540a8ced87",
+    "name": "link out 5",
+    "mode": "link",
+    "links": [
+      "c1b2b988f8779d83"
+    ],
+    "x": 2855,
+    "y": 420,
+    "wires": []
+  },
+  {
+    "id": "c8a13d94f3c07ea3",
+    "type": "link out",
+    "z": "7f653c540a8ced87",
+    "name": "link out 6",
+    "mode": "link",
+    "links": [
+      "f39680f06e92786e"
+    ],
+    "x": 1755,
+    "y": 2420,
+    "wires": []
+  },
+  {
+    "id": "832ca47bed3a8629",
+    "type": "link out",
+    "z": "7f653c540a8ced87",
+    "name": "link out 7",
+    "mode": "link",
+    "links": [
+      "9f834652772dc799"
+    ],
+    "x": 2855,
+    "y": 560,
+    "wires": []
+  },
+  {
+    "id": "fb129484a61b38cb",
+    "type": "link out",
+    "z": "7f653c540a8ced87",
+    "name": "link out 8",
+    "mode": "link",
+    "links": [
+      "3907af639caa19e2"
+    ],
+    "x": 1755,
+    "y": 2460,
+    "wires": []
+  },
+  {
+    "id": "087cc8a5c5762f13",
+    "type": "link out",
+    "z": "7f653c540a8ced87",
+    "name": "link out 9",
+    "mode": "link",
+    "links": [
+      "235024700493fd23"
+    ],
+    "x": 2855,
+    "y": 700,
+    "wires": []
+  },
+  {
+    "id": "74e2fe1b2d8d999a",
+    "type": "link out",
+    "z": "7f653c540a8ced87",
+    "name": "link out 10",
+    "mode": "link",
+    "links": [
+      "b7907e41d962630d"
+    ],
+    "x": 1755,
+    "y": 2500,
+    "wires": []
+  },
+  {
+    "id": "28fc8d410825088a",
+    "type": "link out",
+    "z": "7f653c540a8ced87",
+    "name": "link out 11",
+    "mode": "link",
+    "links": [
+      "5e5318a02220f2ce"
+    ],
+    "x": 2855,
+    "y": 840,
+    "wires": []
+  },
+  {
+    "id": "39e1f86b2167a1c4",
+    "type": "link out",
+    "z": "7f653c540a8ced87",
+    "name": "link out 12",
+    "mode": "link",
+    "links": [
+      "6fab1cca075710b7"
+    ],
+    "x": 1755,
+    "y": 2540,
+    "wires": []
+  },
+  {
+    "id": "36710c5498b9b45c",
+    "type": "link out",
+    "z": "7f653c540a8ced87",
+    "name": "link out 13",
+    "mode": "link",
+    "links": [
+      "528f1c51b4749cd3"
+    ],
+    "x": 2855,
+    "y": 980,
+    "wires": []
+  },
+  {
+    "id": "21c6bdc8121d2571",
+    "type": "link out",
+    "z": "7f653c540a8ced87",
+    "name": "link out 14",
+    "mode": "link",
+    "links": [
+      "85303f793c8b19a2"
+    ],
+    "x": 1755,
+    "y": 2580,
+    "wires": []
+  },
+  {
+    "id": "b97cf3fa365d3736",
+    "type": "link out",
+    "z": "7f653c540a8ced87",
+    "name": "link out 15",
+    "mode": "link",
+    "links": [
+      "8d19a0634e8bf98f"
+    ],
+    "x": 3235,
+    "y": 1240,
+    "wires": []
+  },
+  {
+    "id": "9f30d69b15fde63b",
+    "type": "link out",
+    "z": "7f653c540a8ced87",
+    "name": "link out 17",
+    "mode": "link",
+    "links": [
+      "04cdb0cb0c7488e6"
+    ],
+    "x": 3235,
+    "y": 1320,
+    "wires": []
+  },
+  {
+    "id": "7a49eca4cef3bfde",
+    "type": "link out",
+    "z": "7f653c540a8ced87",
+    "name": "link out 19",
+    "mode": "link",
+    "links": [
+      "bae887b6c4fb00d7"
+    ],
+    "x": 3235,
+    "y": 1440,
+    "wires": []
+  },
+  {
+    "id": "918ac3ee69e95ada",
+    "type": "link out",
+    "z": "7f653c540a8ced87",
+    "name": "link out 21",
+    "mode": "link",
+    "links": [
+      "9b9c3520b5178bd2"
+    ],
+    "x": 3235,
+    "y": 1520,
+    "wires": []
+  },
+  {
+    "id": "2df76ecfde7a77ae",
+    "type": "link out",
+    "z": "7f653c540a8ced87",
+    "name": "link out 23",
+    "mode": "link",
+    "links": [
+      "549e8ddfb5f51aab"
+    ],
+    "x": 1135,
+    "y": 300,
+    "wires": []
+  },
+  {
+    "id": "907ab766b787943e",
+    "type": "link out",
+    "z": "7f653c540a8ced87",
+    "name": "link out 24",
+    "mode": "link",
+    "links": [
+      "30b8011584ad207e"
+    ],
+    "x": 1135,
+    "y": 800,
+    "wires": []
+  },
+  {
+    "id": "7805a570fa7d1b0c",
+    "type": "inject",
+    "z": "7f653c540a8ced87",
+    "name": "Trigger",
+    "props": [],
+    "repeat": "5",
+    "crontab": "",
+    "once": false,
+    "onceDelay": 0.1,
+    "topic": "",
+    "x": 2100,
+    "y": 1400,
+    "wires": [
+      [
+        "cbd046f7c94dc654",
+        "a66c8d5a91cfd3e5",
+        "b1840c3ac8784c42",
+        "125bcab1725f5502"
+      ]
+    ]
+  },
+  {
+    "id": "cf2c53671c242f99",
+    "type": "mongodb4",
+    "z": "7f653c540a8ced87",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "Find",
+    "x": 1410,
+    "y": 2340,
+    "wires": [
+      [
+        "82269078a8fdba20"
+      ]
+    ]
+  },
+  {
+    "id": "7e205b0eefd79279",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Encontrar Temperatura",
+    "func": "let pastTime = msg.pastTime; // Timestamp limite obtido do cálculo\n\nmsg.payload = {\n    tipo: \"temperatura\",\n    time: { $gte: pastTime } // Filtra registros das últimas 24 horas\n};\nmsg.operation = \"find\";\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1160,
+    "y": 2340,
+    "wires": [
+      [
+        "cf2c53671c242f99"
+      ]
+    ]
+  },
+  {
+    "id": "b26b6e195b030246",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Encontrar Humidade",
+    "func": "let pastTime = msg.pastTime; // Timestamp limite obtido do cálculo\n\nmsg.payload = {\n    tipo: \"humidade\",\n    time: { $gte: pastTime } // Filtra registros das últimas 24 horas\n};\nmsg.operation = \"find\";\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1160,
+    "y": 2380,
+    "wires": [
+      [
+        "17ebc5c457ee73e7"
+      ]
+    ]
+  },
+  {
+    "id": "17ebc5c457ee73e7",
+    "type": "mongodb4",
+    "z": "7f653c540a8ced87",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "Find",
+    "x": 1410,
+    "y": 2380,
+    "wires": [
+      [
+        "2685e69b0b66d8e3"
+      ]
+    ]
+  },
+  {
+    "id": "1192263322028c15",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Encontrar Luminosidade",
+    "func": "let pastTime = msg.pastTime; // Timestamp limite obtido do cálculo\n\nmsg.payload = {\n    tipo: \"luminosidade\",\n    time: { $gte: pastTime } // Filtra registros das últimas 24 horas\n};\nmsg.operation = \"find\";\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1170,
+    "y": 2420,
+    "wires": [
+      [
+        "13309314d2a2cc84"
+      ]
+    ]
+  },
+  {
+    "id": "ed5bc6dfe1aaceb9",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Encontrar Infrared",
+    "func": "let pastTime = msg.pastTime; // Timestamp limite obtido do cálculo\n\nmsg.payload = {\n    tipo: \"infrared\",\n    time: { $gte: pastTime } // Filtra registros das últimas 24 horas\n};\nmsg.operation = \"find\";\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1150,
+    "y": 2460,
+    "wires": [
+      [
+        "e9ca7e0ee0ecb459"
+      ]
+    ]
+  },
+  {
+    "id": "073d5da70c447127",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Encontra Exposição",
+    "func": "let pastTime = msg.pastTime; // Timestamp limite obtido do cálculo\n\nmsg.payload = {\n    tipo: \"exposicao\",\n    time: { $gte: pastTime } // Filtra registros das últimas 24 horas\n};\nmsg.operation = \"find\";\nreturn msg;\n\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1160,
+    "y": 2500,
+    "wires": [
+      [
+        "27365d0985208bc5"
+      ]
+    ]
+  },
+  {
+    "id": "13309314d2a2cc84",
+    "type": "mongodb4",
+    "z": "7f653c540a8ced87",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "Find",
+    "x": 1410,
+    "y": 2420,
+    "wires": [
+      [
+        "10b4db2deeb9793e"
+      ]
+    ]
+  },
+  {
+    "id": "e9ca7e0ee0ecb459",
+    "type": "mongodb4",
+    "z": "7f653c540a8ced87",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "Find",
+    "x": 1410,
+    "y": 2460,
+    "wires": [
+      [
+        "a48cc59e847408b5"
+      ]
+    ]
+  },
+  {
+    "id": "27365d0985208bc5",
+    "type": "mongodb4",
+    "z": "7f653c540a8ced87",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "Find",
+    "x": 1410,
+    "y": 2500,
+    "wires": [
+      [
+        "cf8ce91cd8a943d2"
+      ]
+    ]
+  },
+  {
+    "id": "77ee9b72dfb48305",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Encontra Chuva",
+    "func": "let pastTime = msg.pastTime; // Timestamp limite obtido do cálculo\n\nmsg.payload = {\n    tipo: \"chuva\",\n    time: { $gte: pastTime } // Filtra registros das últimas 24 horas\n};\nmsg.operation = \"find\";\nreturn msg;\n\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1140,
+    "y": 2540,
+    "wires": [
+      [
+        "e489622f8784020c"
+      ]
+    ]
+  },
+  {
+    "id": "ec6f09a904e6860b",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Encontra Ar",
+    "func": "let pastTime = msg.pastTime; // Timestamp limite obtido do cálculo\n\nmsg.payload = {\n    tipo: \"ar\",\n    time: { $gte: pastTime } // Filtra registros das últimas 24 horas\n};\nmsg.operation = \"find\";\nreturn msg;\n\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1130,
+    "y": 2580,
+    "wires": [
+      [
+        "173a2bb18513a62f"
+      ]
+    ]
+  },
+  {
+    "id": "e489622f8784020c",
+    "type": "mongodb4",
+    "z": "7f653c540a8ced87",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "Find",
+    "x": 1410,
+    "y": 2540,
+    "wires": [
+      [
+        "74112383374a550e"
+      ]
+    ]
+  },
+  {
+    "id": "173a2bb18513a62f",
+    "type": "mongodb4",
+    "z": "7f653c540a8ced87",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "Find",
+    "x": 1410,
+    "y": 2580,
+    "wires": [
+      [
+        "8aa2e84a4b4c79be"
+      ]
+    ]
+  },
+  {
+    "id": "f8f7a598c6d8ef17",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "12",
+    "func": "let now = new Date();\nlet pastTime = new Date(now.getTime() - (12 * 60 * 60 * 1000)).toISOString(); // 12 horas atrás\n\nmsg.pastTime = pastTime; // Adiciona o timestamp limite à mensagem\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 870,
+    "y": 1720,
+    "wires": [
+      [
+        "787663cc2ddb5a15",
+        "3a7691b11a1b4ec5",
+        "809c2eb22d806a9a",
+        "e6556f9bbd05fa1e"
+      ]
+    ]
+  },
+  {
+    "id": "42ab38b433067649",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "1",
+    "func": "let now = new Date();\nlet pastTime = new Date(now.getTime() - (1 * 60 * 60 * 1000)).toISOString(); // 1 hora atrás\n\nmsg.pastTime = pastTime; // Adiciona o timestamp limite à mensagem\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 870,
+    "y": 1680,
+    "wires": [
+      [
+        "9fb69a24f7d454b7",
+        "2a46ba3a990bdf26",
+        "2ea3402d0c57859b",
+        "97f4843764e170dd"
+      ]
+    ]
+  },
+  {
+    "id": "570754f8a95aedda",
+    "type": "switch",
+    "z": "7f653c540a8ced87",
+    "name": "",
+    "property": "payload",
+    "propertyType": "msg",
+    "rules": [
+      {
+        "t": "false"
+      },
+      {
+        "t": "true"
+      }
+    ],
+    "checkall": "true",
+    "repair": false,
+    "outputs": 2,
+    "x": 730,
+    "y": 1700,
+    "wires": [
+      [
+        "42ab38b433067649"
+      ],
+      [
+        "f8f7a598c6d8ef17"
+      ]
+    ]
+  },
+  {
+    "id": "a38f9a11862ee174",
+    "type": "ui_switch",
+    "z": "7f653c540a8ced87",
+    "name": "",
+    "label": "1h - 12h - Mov",
+    "tooltip": "",
+    "group": "b0842edc17a666ba",
+    "order": 1,
+    "width": 7,
+    "height": 1,
+    "passthru": true,
+    "decouple": "false",
+    "topic": "topic",
+    "topicType": "msg",
+    "style": "",
+    "onvalue": "true",
+    "onvalueType": "bool",
+    "onicon": "",
+    "oncolor": "",
+    "offvalue": "false",
+    "offvalueType": "bool",
+    "officon": "",
+    "offcolor": "",
+    "animate": false,
+    "className": "",
+    "x": 520,
+    "y": 1700,
+    "wires": [
+      [
+        "570754f8a95aedda"
+      ]
+    ]
+  },
+  {
+    "id": "1e857cadc48d1908",
+    "type": "inject",
+    "z": "7f653c540a8ced87",
+    "name": "Trigger",
+    "props": [],
+    "repeat": "5",
+    "crontab": "",
+    "once": false,
+    "onceDelay": "2",
+    "topic": "",
+    "x": 280,
+    "y": 1700,
+    "wires": [
+      [
+        "a38f9a11862ee174"
+      ]
+    ]
+  },
+  {
+    "id": "921452de76cf9049",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "12",
+    "func": "let now = new Date();\nlet pastTime = new Date(now.getTime() - (12 * 60 * 60 * 1000)).toISOString(); // 12 horas atrás\n\nmsg.pastTime = pastTime; // Adiciona o timestamp limite à mensagem\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 870,
+    "y": 2320,
+    "wires": [
+      [
+        "7e205b0eefd79279",
+        "b26b6e195b030246",
+        "ec6f09a904e6860b",
+        "77ee9b72dfb48305",
+        "073d5da70c447127",
+        "ed5bc6dfe1aaceb9",
+        "1192263322028c15"
+      ]
+    ]
+  },
+  {
+    "id": "c09dae60c042b968",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "1",
+    "func": "let now = new Date();\nlet pastTime = new Date(now.getTime() - (1 * 60 * 60 * 1000)).toISOString(); // 1 hora atrás\n\nmsg.pastTime = pastTime; // Adiciona o timestamp limite à mensagem\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 870,
+    "y": 2280,
+    "wires": [
+      [
+        "fa38b8e0607ca22c",
+        "b8cfcf1238bbfca2",
+        "2326ae5221179e73",
+        "8bc1437283f7a3ed",
+        "17b80138087613e4",
+        "302d0b1fab4f8ad7",
+        "3197641fbf968af5"
+      ]
+    ]
+  },
+  {
+    "id": "1102c66e07ad077e",
+    "type": "switch",
+    "z": "7f653c540a8ced87",
+    "name": "",
+    "property": "payload",
+    "propertyType": "msg",
+    "rules": [
+      {
+        "t": "false"
+      },
+      {
+        "t": "true"
+      }
+    ],
+    "checkall": "true",
+    "repair": false,
+    "outputs": 2,
+    "x": 730,
+    "y": 2300,
+    "wires": [
+      [
+        "c09dae60c042b968"
+      ],
+      [
+        "921452de76cf9049"
+      ]
+    ]
+  },
+  {
+    "id": "a99dc1f042237c04",
+    "type": "ui_switch",
+    "z": "7f653c540a8ced87",
+    "name": "",
+    "label": "1h - 12h - Atm",
+    "tooltip": "",
+    "group": "b0842edc17a666ba",
+    "order": 2,
+    "width": 7,
+    "height": 1,
+    "passthru": true,
+    "decouple": "false",
+    "topic": "topic",
+    "topicType": "msg",
+    "style": "",
+    "onvalue": "true",
+    "onvalueType": "bool",
+    "onicon": "",
+    "oncolor": "",
+    "offvalue": "false",
+    "offvalueType": "bool",
+    "officon": "",
+    "offcolor": "",
+    "animate": false,
+    "className": "",
+    "x": 520,
+    "y": 2300,
+    "wires": [
+      [
+        "1102c66e07ad077e"
+      ]
+    ]
+  },
+  {
+    "id": "a56199134027b3d6",
+    "type": "inject",
+    "z": "7f653c540a8ced87",
+    "name": "Trigger",
+    "props": [],
+    "repeat": "5",
+    "crontab": "",
+    "once": false,
+    "onceDelay": 0.1,
+    "topic": "",
+    "x": 280,
+    "y": 2300,
+    "wires": [
+      [
+        "a99dc1f042237c04"
+      ]
+    ]
+  },
+  {
+    "id": "d7d0f27cb26bee0a",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Grafico Distancia Frontal",
+    "func": "// Supondo que msg.payload contenha um array de objetos\nlet data = msg.payload.map(item => {\n    return {\n        x: new Date(item.time).getTime(), // Converte o campo time para timestamp\n        y: item.valor // Usa o campo temperatura para o eixo y\n    };\n});\n\nmsg.payload = [{\n    series: [\"Distancia Frontal\"],\n    data: [data],\n    labels: data.map(d => new Date(d.x).toLocaleString()) // Converte timestamp para string legível\n}];\n\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1590,
+    "y": 1740,
+    "wires": [
+      [
+        "96ebd5bbd49f106f"
+      ]
+    ]
+  },
+  {
+    "id": "f825663898c7d587",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Grafico Distancia Traseira",
+    "func": "// Supondo que msg.payload contenha um array de objetos\nlet data = msg.payload.map(item => {\n    return {\n        x: new Date(item.time).getTime(), // Converte o campo time para timestamp\n        y: item.valor // Usa o campo temperatura para o eixo y\n    };\n});\n\nmsg.payload = [{\n    series: [\"Distancia Traseira\"],\n    data: [data],\n    labels: data.map(d => new Date(d.x).toLocaleString()) // Converte timestamp para string legível\n}];\n\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1590,
+    "y": 1780,
+    "wires": [
+      [
+        "3ed38663f293dec2"
+      ]
+    ]
+  },
+  {
+    "id": "5bf6c570a53316d1",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Grafico Velocidade",
+    "func": "// Supondo que msg.payload contenha um array de objetos\nlet data = msg.payload.map(item => {\n    return {\n        x: new Date(item.time).getTime(), // Converte o campo time para timestamp\n        y: item.valor // Usa o campo temperatura para o eixo y\n    };\n});\n\nmsg.payload = [{\n    series: [\"Velocidade\"],\n    data: [data],\n    labels: data.map(d => new Date(d.x).toLocaleString()) // Converte timestamp para string legível\n}];\n\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1570,
+    "y": 1820,
+    "wires": [
+      [
+        "424c4042534a9dd8"
+      ]
+    ]
+  },
+  {
+    "id": "ab70a62562d08688",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Grafico Inclinação",
+    "func": "// Supondo que msg.payload contenha um array de objetos\nlet data = msg.payload.map(item => {\n    return {\n        x: new Date(item.time).getTime(), // Converte o campo time para timestamp\n        y: item.valor // Usa o campo temperatura para o eixo y\n    };\n});\n\nmsg.payload = [{\n    series: [\"Inclinacao\"],\n    data: [data],\n    labels: data.map(d => new Date(d.x).toLocaleString()) // Converte timestamp para string legível\n}];\n\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1570,
+    "y": 1860,
+    "wires": [
+      [
+        "045dea6bb07298bb"
+      ]
+    ]
+  },
+  {
+    "id": "96ebd5bbd49f106f",
+    "type": "link out",
+    "z": "7f653c540a8ced87",
+    "name": "link out 25",
+    "mode": "link",
+    "links": [
+      "b5993e19c61e02d2"
+    ],
+    "x": 1755,
+    "y": 1740,
+    "wires": []
+  },
+  {
+    "id": "3ed38663f293dec2",
+    "type": "link out",
+    "z": "7f653c540a8ced87",
+    "name": "link out 26",
+    "mode": "link",
+    "links": [
+      "894203e95cc7da2c"
+    ],
+    "x": 1755,
+    "y": 1780,
+    "wires": []
+  },
+  {
+    "id": "424c4042534a9dd8",
+    "type": "link out",
+    "z": "7f653c540a8ced87",
+    "name": "link out 27",
+    "mode": "link",
+    "links": [
+      "8dee95923299c080"
+    ],
+    "x": 1755,
+    "y": 1820,
+    "wires": []
+  },
+  {
+    "id": "045dea6bb07298bb",
+    "type": "link out",
+    "z": "7f653c540a8ced87",
+    "name": "link out 28",
+    "mode": "link",
+    "links": [
+      "7a6b1a248adc1449"
+    ],
+    "x": 1755,
+    "y": 1860,
+    "wires": []
+  },
+  {
+    "id": "787663cc2ddb5a15",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Encontra Distancia Frontal",
+    "func": "let pastTime = msg.pastTime; // Timestamp limite obtido do cálculo\n\nmsg.payload = {\n    tipo: \"frontal\",\n    time: { $gte: pastTime } // Filtra registros das últimas 24 horas\n};\nmsg.operation = \"find\";\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1180,
+    "y": 1740,
+    "wires": [
+      [
+        "d0077a2236437560"
+      ]
+    ]
+  },
+  {
+    "id": "3a7691b11a1b4ec5",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Encontra Distancia Traseira",
+    "func": "let pastTime = msg.pastTime; // Timestamp limite obtido do cálculo\n\nmsg.payload = {\n    tipo: \"traseira\",\n    time: { $gte: pastTime } // Filtra registros das últimas 24 horas\n};\nmsg.operation = \"find\";\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1180,
+    "y": 1780,
+    "wires": [
+      [
+        "9fe7a1b34f80fb3c"
+      ]
+    ]
+  },
+  {
+    "id": "d0077a2236437560",
+    "type": "mongodb4",
+    "z": "7f653c540a8ced87",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "Find",
+    "x": 1390,
+    "y": 1740,
+    "wires": [
+      [
+        "d7d0f27cb26bee0a"
+      ]
+    ]
+  },
+  {
+    "id": "9fe7a1b34f80fb3c",
+    "type": "mongodb4",
+    "z": "7f653c540a8ced87",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "Find",
+    "x": 1390,
+    "y": 1780,
+    "wires": [
+      [
+        "f825663898c7d587"
+      ]
+    ]
+  },
+  {
+    "id": "809c2eb22d806a9a",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Encontra Velocidade",
+    "func": "let pastTime = msg.pastTime; // Timestamp limite obtido do cálculo\n\nmsg.payload = {\n    tipo: \"velocidade\",\n    time: { $gte: pastTime } // Filtra registros das últimas 24 horas\n};\nmsg.operation = \"find\";\nreturn msg;\n\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1160,
+    "y": 1820,
+    "wires": [
+      [
+        "6eefb4654cd153a7"
+      ]
+    ]
+  },
+  {
+    "id": "e6556f9bbd05fa1e",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Encontra Inclinação",
+    "func": "let pastTime = msg.pastTime; // Timestamp limite obtido do cálculo\n\nmsg.payload = {\n    tipo: \"inclinacao\",\n    time: { $gte: pastTime } // Filtra registros das últimas 24 horas\n};\nmsg.operation = \"find\";\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1160,
+    "y": 1860,
+    "wires": [
+      [
+        "66d1ee0dd3dcf4b5"
+      ]
+    ]
+  },
+  {
+    "id": "6eefb4654cd153a7",
+    "type": "mongodb4",
+    "z": "7f653c540a8ced87",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "Find",
+    "x": 1390,
+    "y": 1820,
+    "wires": [
+      [
+        "5bf6c570a53316d1"
+      ]
+    ]
+  },
+  {
+    "id": "66d1ee0dd3dcf4b5",
+    "type": "mongodb4",
+    "z": "7f653c540a8ced87",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "Find",
+    "x": 1390,
+    "y": 1860,
+    "wires": [
+      [
+        "ab70a62562d08688"
+      ]
+    ]
+  },
+  {
+    "id": "fabb951a0c6b3f4b",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Grafico Distancia Frontal",
+    "func": "// Supondo que msg.payload contenha um array de objetos\nlet data = msg.payload.map(item => {\n    return {\n        x: new Date(item.time).getTime(), // Converte o campo time para timestamp\n        y: item.valor // Usa o campo temperatura para o eixo y\n    };\n});\n\nmsg.payload = [{\n    series: [\"Distancia Frontal\"],\n    data: [data],\n    labels: data.map(d => new Date(d.x).toLocaleString()) // Converte timestamp para string legível\n}];\n\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1590,
+    "y": 1540,
+    "wires": [
+      [
+        "164c0ad0db302d97"
+      ]
+    ]
+  },
+  {
+    "id": "04dcad01823c2966",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Grafico Distancia Traseira",
+    "func": "// Supondo que msg.payload contenha um array de objetos\nlet data = msg.payload.map(item => {\n    return {\n        x: new Date(item.time).getTime(), // Converte o campo time para timestamp\n        y: item.valor // Usa o campo temperatura para o eixo y\n    };\n});\n\nmsg.payload = [{\n    series: [\"Distancia Traseira\"],\n    data: [data],\n    labels: data.map(d => new Date(d.x).toLocaleString()) // Converte timestamp para string legível\n}];\n\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1590,
+    "y": 1580,
+    "wires": [
+      [
+        "e8f0b64aa0c8c167"
+      ]
+    ]
+  },
+  {
+    "id": "d728981a6b9bdc8b",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Grafico Velocidade",
+    "func": "// Supondo que msg.payload contenha um array de objetos\nlet data = msg.payload.map(item => {\n    return {\n        x: new Date(item.time).getTime(), // Converte o campo time para timestamp\n        y: item.valor // Usa o campo temperatura para o eixo y\n    };\n});\n\nmsg.payload = [{\n    series: [\"Velocidade\"],\n    data: [data],\n    labels: data.map(d => new Date(d.x).toLocaleString()) // Converte timestamp para string legível\n}];\n\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1570,
+    "y": 1620,
+    "wires": [
+      [
+        "610a0cae959922c4"
+      ]
+    ]
+  },
+  {
+    "id": "38ada9f71b14f0ba",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Grafico Inclinação",
+    "func": "// Supondo que msg.payload contenha um array de objetos\nlet data = msg.payload.map(item => {\n    return {\n        x: new Date(item.time).getTime(), // Converte o campo time para timestamp\n        y: item.valor // Usa o campo temperatura para o eixo y\n    };\n});\n\nmsg.payload = [{\n    series: [\"Inclinacao\"],\n    data: [data],\n    labels: data.map(d => new Date(d.x).toLocaleString()) // Converte timestamp para string legível\n}];\n\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1570,
+    "y": 1660,
+    "wires": [
+      [
+        "0beecd3c227ba2c2"
+      ]
+    ]
+  },
+  {
+    "id": "164c0ad0db302d97",
+    "type": "link out",
+    "z": "7f653c540a8ced87",
+    "name": "link out 29",
+    "mode": "link",
+    "links": [
+      "b5993e19c61e02d2"
+    ],
+    "x": 1755,
+    "y": 1540,
+    "wires": []
+  },
+  {
+    "id": "e8f0b64aa0c8c167",
+    "type": "link out",
+    "z": "7f653c540a8ced87",
+    "name": "link out 30",
+    "mode": "link",
+    "links": [
+      "894203e95cc7da2c"
+    ],
+    "x": 1755,
+    "y": 1580,
+    "wires": []
+  },
+  {
+    "id": "610a0cae959922c4",
+    "type": "link out",
+    "z": "7f653c540a8ced87",
+    "name": "link out 31",
+    "mode": "link",
+    "links": [
+      "8dee95923299c080"
+    ],
+    "x": 1755,
+    "y": 1620,
+    "wires": []
+  },
+  {
+    "id": "0beecd3c227ba2c2",
+    "type": "link out",
+    "z": "7f653c540a8ced87",
+    "name": "link out 32",
+    "mode": "link",
+    "links": [
+      "7a6b1a248adc1449"
+    ],
+    "x": 1755,
+    "y": 1660,
+    "wires": []
+  },
+  {
+    "id": "9fb69a24f7d454b7",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Encontra Distancia Frontal",
+    "func": "let pastTime = msg.pastTime; // Timestamp limite obtido do cálculo\n\nmsg.payload = {\n    tipo: \"frontal\",\n    time: { $gte: pastTime } // Filtra registros das últimas 24 horas\n};\nmsg.operation = \"find\";\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1180,
+    "y": 1540,
+    "wires": [
+      [
+        "a4845c3e29793a26"
+      ]
+    ]
+  },
+  {
+    "id": "2a46ba3a990bdf26",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Encontra Distancia Traseira",
+    "func": "let pastTime = msg.pastTime; // Timestamp limite obtido do cálculo\n\nmsg.payload = {\n    tipo: \"traseira\",\n    time: { $gte: pastTime } // Filtra registros das últimas 24 horas\n};\nmsg.operation = \"find\";\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1180,
+    "y": 1580,
+    "wires": [
+      [
+        "5919a0b213c23069"
+      ]
+    ]
+  },
+  {
+    "id": "a4845c3e29793a26",
+    "type": "mongodb4",
+    "z": "7f653c540a8ced87",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "Find",
+    "x": 1390,
+    "y": 1540,
+    "wires": [
+      [
+        "fabb951a0c6b3f4b"
+      ]
+    ]
+  },
+  {
+    "id": "5919a0b213c23069",
+    "type": "mongodb4",
+    "z": "7f653c540a8ced87",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "Find",
+    "x": 1390,
+    "y": 1580,
+    "wires": [
+      [
+        "04dcad01823c2966"
+      ]
+    ]
+  },
+  {
+    "id": "2ea3402d0c57859b",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Encontra Velocidade",
+    "func": "let pastTime = msg.pastTime; // Timestamp limite obtido do cálculo\n\nmsg.payload = {\n    tipo: \"velocidade\",\n    time: { $gte: pastTime } // Filtra registros das últimas 24 horas\n};\nmsg.operation = \"find\";\nreturn msg;\n\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1160,
+    "y": 1620,
+    "wires": [
+      [
+        "452c5f32ff192283"
+      ]
+    ]
+  },
+  {
+    "id": "97f4843764e170dd",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Encontra Inclinação",
+    "func": "let pastTime = msg.pastTime; // Timestamp limite obtido do cálculo\n\nmsg.payload = {\n    tipo: \"inclinacao\",\n    time: { $gte: pastTime } // Filtra registros das últimas 24 horas\n};\nmsg.operation = \"find\";\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1160,
+    "y": 1660,
+    "wires": [
+      [
+        "ed52c326f57a6b7c"
+      ]
+    ]
+  },
+  {
+    "id": "452c5f32ff192283",
+    "type": "mongodb4",
+    "z": "7f653c540a8ced87",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "Find",
+    "x": 1390,
+    "y": 1620,
+    "wires": [
+      [
+        "d728981a6b9bdc8b"
+      ]
+    ]
+  },
+  {
+    "id": "ed52c326f57a6b7c",
+    "type": "mongodb4",
+    "z": "7f653c540a8ced87",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "Find",
+    "x": 1390,
+    "y": 1660,
+    "wires": [
+      [
+        "38ada9f71b14f0ba"
+      ]
+    ]
+  },
+  {
+    "id": "a4d1908d8d0915a5",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Grafico Temperatura",
+    "func": "// Supondo que msg.payload contenha um array de objetos\nlet data = msg.payload.map(item => {\n    return {\n        x: new Date(item.time).getTime(), // Converte o campo time para timestamp\n        y: item.valor // Usa o campo temperatura para o eixo y\n    };\n});\n\nmsg.payload = [{\n    series: [\"Temperatura\"],\n    data: [data],\n    labels: data.map(d => new Date(d.x).toLocaleString()) // Converte timestamp para string legível\n}];\n\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1600,
+    "y": 2020,
+    "wires": [
+      [
+        "ef846064b6460add"
+      ]
+    ]
+  },
+  {
+    "id": "01ed9cd06a454b96",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Grafico Humidade",
+    "func": "// Supondo que msg.payload contenha um array de objetos\nlet data = msg.payload.map(item => {\n    return {\n        x: new Date(item.time).getTime(), // Converte o campo time para timestamp\n        y: item.valor // Usa o campo temperatura para o eixo y\n    };\n});\n\nmsg.payload = [{\n    series: [\"Humidade\"],\n    data: [data],\n    labels: data.map(d => new Date(d.x).toLocaleString()) // Converte timestamp para string legível\n}];\n\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1590,
+    "y": 2060,
+    "wires": [
+      [
+        "063a586e765c215e"
+      ]
+    ]
+  },
+  {
+    "id": "a256ce571af54b10",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Grafico Luminosidade",
+    "func": "// Supondo que msg.payload contenha um array de objetos\nlet data = msg.payload.map(item => {\n    return {\n        x: new Date(item.time).getTime(), // Converte o campo time para timestamp\n        y: item.valor // Usa o campo temperatura para o eixo y\n    };\n});\n\nmsg.payload = [{\n    series: [\"Luminosidade\"],\n    data: [data],\n    labels: data.map(d => new Date(d.x).toLocaleString()) // Converte timestamp para string legível\n}];\n\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1600,
+    "y": 2100,
+    "wires": [
+      [
+        "19410b2733dbfd58"
+      ]
+    ]
+  },
+  {
+    "id": "6b1386088ee799a6",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Grafico InfraRed",
+    "func": "// Supondo que msg.payload contenha um array de objetos\nlet data = msg.payload.map(item => {\n    return {\n        x: new Date(item.time).getTime(), // Converte o campo time para timestamp\n        y: item.valor // Usa o campo temperatura para o eixo y\n    };\n});\n\nmsg.payload = [{\n    series: [\"InfraRed\"],\n    data: [data],\n    labels: data.map(d => new Date(d.x).toLocaleString()) // Converte timestamp para string legível\n}];\n\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1580,
+    "y": 2140,
+    "wires": [
+      [
+        "8e1db80794f916fb"
+      ]
+    ]
+  },
+  {
+    "id": "8393899e3ccd6335",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Grafico Exposição",
+    "func": "// Supondo que msg.payload contenha um array de objetos\nlet data = msg.payload.map(item => {\n    return {\n        x: new Date(item.time).getTime(), // Converte o campo time para timestamp\n        y: item.valor // Usa o campo temperatura para o eixo y\n    };\n});\n\nmsg.payload = [{\n    series: [\"Exposição\"],\n    data: [data],\n    labels: data.map(d => new Date(d.x).toLocaleString()) // Converte timestamp para string legível\n}];\n\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1590,
+    "y": 2180,
+    "wires": [
+      [
+        "d28824632e0fb111"
+      ]
+    ]
+  },
+  {
+    "id": "29dc37f6fcc77f7a",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Grafico Chuva",
+    "func": "// Supondo que msg.payload contenha um array de objetos\nlet data = msg.payload.map(item => {\n    return {\n        x: new Date(item.time).getTime(), // Converte o campo time para timestamp\n        y: item.valor // Usa o campo temperatura para o eixo y\n    };\n});\n\nmsg.payload = [{\n    series: [\"Chuva\"],\n    data: [data],\n    labels: data.map(d => new Date(d.x).toLocaleString()) // Converte timestamp para string legível\n}];\n\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1580,
+    "y": 2220,
+    "wires": [
+      [
+        "3ec90e19ec77ccde"
+      ]
+    ]
+  },
+  {
+    "id": "15ff083bb08350f8",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Grafico Ar",
+    "func": "// Supondo que msg.payload contenha um array de objetos\nlet data = msg.payload.map(item => {\n    return {\n        x: new Date(item.time).getTime(), // Converte o campo time para timestamp\n        y: item.valor // Usa o campo temperatura para o eixo y\n    };\n});\n\nmsg.payload = [{\n    series: [\"Ar\"],\n    data: [data],\n    labels: data.map(d => new Date(d.x).toLocaleString()) // Converte timestamp para string legível\n}];\n\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1560,
+    "y": 2260,
+    "wires": [
+      [
+        "0f91e0e22950a683"
+      ]
+    ]
+  },
+  {
+    "id": "ef846064b6460add",
+    "type": "link out",
+    "z": "7f653c540a8ced87",
+    "name": "link out 33",
+    "mode": "link",
+    "links": [
+      "4d4e51ef83722019"
+    ],
+    "x": 1755,
+    "y": 2020,
+    "wires": []
+  },
+  {
+    "id": "063a586e765c215e",
+    "type": "link out",
+    "z": "7f653c540a8ced87",
+    "name": "link out 34",
+    "mode": "link",
+    "links": [
+      "628539a533627940"
+    ],
+    "x": 1755,
+    "y": 2060,
+    "wires": []
+  },
+  {
+    "id": "19410b2733dbfd58",
+    "type": "link out",
+    "z": "7f653c540a8ced87",
+    "name": "link out 35",
+    "mode": "link",
+    "links": [
+      "f39680f06e92786e"
+    ],
+    "x": 1755,
+    "y": 2100,
+    "wires": []
+  },
+  {
+    "id": "8e1db80794f916fb",
+    "type": "link out",
+    "z": "7f653c540a8ced87",
+    "name": "link out 36",
+    "mode": "link",
+    "links": [
+      "3907af639caa19e2"
+    ],
+    "x": 1755,
+    "y": 2140,
+    "wires": []
+  },
+  {
+    "id": "d28824632e0fb111",
+    "type": "link out",
+    "z": "7f653c540a8ced87",
+    "name": "link out 37",
+    "mode": "link",
+    "links": [
+      "b7907e41d962630d"
+    ],
+    "x": 1755,
+    "y": 2180,
+    "wires": []
+  },
+  {
+    "id": "3ec90e19ec77ccde",
+    "type": "link out",
+    "z": "7f653c540a8ced87",
+    "name": "link out 38",
+    "mode": "link",
+    "links": [
+      "6fab1cca075710b7"
+    ],
+    "x": 1755,
+    "y": 2220,
+    "wires": []
+  },
+  {
+    "id": "0f91e0e22950a683",
+    "type": "link out",
+    "z": "7f653c540a8ced87",
+    "name": "link out 39",
+    "mode": "link",
+    "links": [
+      "85303f793c8b19a2"
+    ],
+    "x": 1755,
+    "y": 2260,
+    "wires": []
+  },
+  {
+    "id": "2cf8ad4005bbaa11",
+    "type": "mongodb4",
+    "z": "7f653c540a8ced87",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "Find",
+    "x": 1410,
+    "y": 2020,
+    "wires": [
+      [
+        "a4d1908d8d0915a5"
+      ]
+    ]
+  },
+  {
+    "id": "fa38b8e0607ca22c",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Encontrar Temperatura",
+    "func": "let pastTime = msg.pastTime; // Timestamp limite obtido do cálculo\n\nmsg.payload = {\n    tipo: \"temperatura\",\n    time: { $gte: pastTime } // Filtra registros das últimas 24 horas\n};\nmsg.operation = \"find\";\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1160,
+    "y": 2020,
+    "wires": [
+      [
+        "2cf8ad4005bbaa11"
+      ]
+    ]
+  },
+  {
+    "id": "b8cfcf1238bbfca2",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Encontrar Humidade",
+    "func": "let pastTime = msg.pastTime; // Timestamp limite obtido do cálculo\n\nmsg.payload = {\n    tipo: \"humidade\",\n    time: { $gte: pastTime } // Filtra registros das últimas 24 horas\n};\nmsg.operation = \"find\";\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1160,
+    "y": 2060,
+    "wires": [
+      [
+        "6addd064f3e11447"
+      ]
+    ]
+  },
+  {
+    "id": "6addd064f3e11447",
+    "type": "mongodb4",
+    "z": "7f653c540a8ced87",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "Find",
+    "x": 1410,
+    "y": 2060,
+    "wires": [
+      [
+        "01ed9cd06a454b96"
+      ]
+    ]
+  },
+  {
+    "id": "2326ae5221179e73",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Encontrar Luminosidade",
+    "func": "let pastTime = msg.pastTime; // Timestamp limite obtido do cálculo\n\nmsg.payload = {\n    tipo: \"luminosidade\",\n    time: { $gte: pastTime } // Filtra registros das últimas 24 horas\n};\nmsg.operation = \"find\";\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1170,
+    "y": 2100,
+    "wires": [
+      [
+        "e29729a102a2d533"
+      ]
+    ]
+  },
+  {
+    "id": "8bc1437283f7a3ed",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Encontrar Infrared",
+    "func": "let pastTime = msg.pastTime; // Timestamp limite obtido do cálculo\n\nmsg.payload = {\n    tipo: \"infrared\",\n    time: { $gte: pastTime } // Filtra registros das últimas 24 horas\n};\nmsg.operation = \"find\";\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1150,
+    "y": 2140,
+    "wires": [
+      [
+        "4c0d8f8a73cfb86a"
+      ]
+    ]
+  },
+  {
+    "id": "17b80138087613e4",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Encontra Exposição",
+    "func": "let pastTime = msg.pastTime; // Timestamp limite obtido do cálculo\n\nmsg.payload = {\n    tipo: \"exposicao\",\n    time: { $gte: pastTime } // Filtra registros das últimas 24 horas\n};\nmsg.operation = \"find\";\nreturn msg;\n\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1160,
+    "y": 2180,
+    "wires": [
+      [
+        "9b724f1852bcc665"
+      ]
+    ]
+  },
+  {
+    "id": "e29729a102a2d533",
+    "type": "mongodb4",
+    "z": "7f653c540a8ced87",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "Find",
+    "x": 1410,
+    "y": 2100,
+    "wires": [
+      [
+        "a256ce571af54b10"
+      ]
+    ]
+  },
+  {
+    "id": "4c0d8f8a73cfb86a",
+    "type": "mongodb4",
+    "z": "7f653c540a8ced87",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "Find",
+    "x": 1410,
+    "y": 2140,
+    "wires": [
+      [
+        "6b1386088ee799a6"
+      ]
+    ]
+  },
+  {
+    "id": "9b724f1852bcc665",
+    "type": "mongodb4",
+    "z": "7f653c540a8ced87",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "Find",
+    "x": 1410,
+    "y": 2180,
+    "wires": [
+      [
+        "8393899e3ccd6335"
+      ]
+    ]
+  },
+  {
+    "id": "302d0b1fab4f8ad7",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Encontra Chuva",
+    "func": "let pastTime = msg.pastTime; // Timestamp limite obtido do cálculo\n\nmsg.payload = {\n    tipo: \"chuva\",\n    time: { $gte: pastTime } // Filtra registros das últimas 24 horas\n};\nmsg.operation = \"find\";\nreturn msg;\n\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1140,
+    "y": 2220,
+    "wires": [
+      [
+        "869f30df345775c3"
+      ]
+    ]
+  },
+  {
+    "id": "3197641fbf968af5",
+    "type": "function",
+    "z": "7f653c540a8ced87",
+    "name": "Encontra Ar",
+    "func": "let pastTime = msg.pastTime; // Timestamp limite obtido do cálculo\n\nmsg.payload = {\n    tipo: \"ar\",\n    time: { $gte: pastTime } // Filtra registros das últimas 24 horas\n};\nmsg.operation = \"find\";\nreturn msg;\n\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1130,
+    "y": 2260,
+    "wires": [
+      [
+        "529163a8702b864f"
+      ]
+    ]
+  },
+  {
+    "id": "869f30df345775c3",
+    "type": "mongodb4",
+    "z": "7f653c540a8ced87",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "Find",
+    "x": 1410,
+    "y": 2220,
+    "wires": [
+      [
+        "29dc37f6fcc77f7a"
+      ]
+    ]
+  },
+  {
+    "id": "529163a8702b864f",
+    "type": "mongodb4",
+    "z": "7f653c540a8ced87",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "Find",
+    "x": 1410,
+    "y": 2260,
+    "wires": [
+      [
+        "15ff083bb08350f8"
+      ]
+    ]
+  },
+  {
+    "id": "5820372e24a6a828",
+    "type": "inject",
+    "z": "7f653c540a8ced87",
+    "name": "",
+    "props": [
+      {
+        "p": "payload"
+      }
+    ],
+    "repeat": "",
+    "crontab": "",
+    "once": true,
+    "onceDelay": 0.1,
+    "topic": "",
+    "payload": "false",
+    "payloadType": "bool",
+    "x": 290,
+    "y": 1660,
+    "wires": [
+      [
+        "a38f9a11862ee174"
+      ]
+    ]
+  },
+  {
+    "id": "e3634760e5f88619",
+    "type": "inject",
+    "z": "7f653c540a8ced87",
+    "name": "",
+    "props": [
+      {
+        "p": "payload"
+      }
+    ],
+    "repeat": "",
+    "crontab": "",
+    "once": true,
+    "onceDelay": 0.1,
+    "topic": "",
+    "payload": "false",
+    "payloadType": "bool",
+    "x": 290,
+    "y": 2260,
+    "wires": [
+      [
+        "a99dc1f042237c04"
+      ]
+    ]
+  },
+  {
+    "id": "ce792db6be777e98",
+    "type": "ui_gauge",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "group": "676cca33bde4e152",
+    "order": 1,
+    "width": 4,
+    "height": 4,
+    "gtype": "gage",
+    "title": "Temperatura",
+    "label": "Cº",
+    "format": "{{value}}",
+    "min": "-20",
+    "max": "50",
+    "colors": [
+      "#00b0b3",
+      "#08ad05",
+      "#d93a3a"
+    ],
+    "seg1": "15",
+    "seg2": "35",
+    "diff": false,
+    "className": "",
+    "x": 610,
+    "y": 240,
+    "wires": []
+  },
+  {
+    "id": "764acc5144526a51",
+    "type": "ui_chart",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "group": "676cca33bde4e152",
+    "order": 4,
+    "width": 4,
+    "height": 4,
+    "label": "Temperatura",
+    "chartType": "line",
+    "legend": "false",
+    "xformat": "HH:mm:ss",
+    "interpolate": "linear",
+    "nodata": "",
+    "dot": false,
+    "ymin": "-20",
+    "ymax": "50",
+    "removeOlder": 1,
+    "removeOlderPoints": "",
+    "removeOlderUnit": "3600",
+    "cutout": 0,
+    "useOneColor": false,
+    "useUTC": false,
+    "colors": [
+      "#1f77b4",
+      "#aec7e8",
+      "#ff7f0e",
+      "#2ca02c",
+      "#98df8a",
+      "#d62728",
+      "#ff9896",
+      "#9467bd",
+      "#c5b0d5"
+    ],
+    "outputs": 1,
+    "useDifferentColor": false,
+    "className": "",
+    "x": 610,
+    "y": 280,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "017afd48e93e87ba",
+    "type": "ui_gauge",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "group": "676cca33bde4e152",
+    "order": 2,
+    "width": 4,
+    "height": 4,
+    "gtype": "wave",
+    "title": "Humidade",
+    "label": "%",
+    "format": "{{value}}",
+    "min": 0,
+    "max": "100",
+    "colors": [
+      "#00b500",
+      "#e6e600",
+      "#ca3838"
+    ],
+    "seg1": "",
+    "seg2": "",
+    "diff": false,
+    "className": "",
+    "x": 610,
+    "y": 320,
+    "wires": []
+  },
+  {
+    "id": "84357fe663b2647b",
+    "type": "ui_gauge",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "group": "94b6afd5ba24bb20",
+    "order": 1,
+    "width": 4,
+    "height": 3,
+    "gtype": "gage",
+    "title": "Luminosidade",
+    "label": "units",
+    "format": "{{value}}",
+    "min": 0,
+    "max": "5000",
+    "colors": [
+      "#00b500",
+      "#e6e600",
+      "#ca3838"
+    ],
+    "seg1": "",
+    "seg2": "",
+    "diff": false,
+    "className": "",
+    "x": 620,
+    "y": 400,
+    "wires": []
+  },
+  {
+    "id": "9c42b88e17693d6c",
+    "type": "ui_gauge",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "group": "94b6afd5ba24bb20",
+    "order": 3,
+    "width": 4,
+    "height": 3,
+    "gtype": "gage",
+    "title": "InfraRed",
+    "label": "units",
+    "format": "{{value}}",
+    "min": 0,
+    "max": "5000",
+    "colors": [
+      "#00b500",
+      "#e6e600",
+      "#ca3838"
+    ],
+    "seg1": "",
+    "seg2": "",
+    "diff": false,
+    "className": "",
+    "x": 600,
+    "y": 480,
+    "wires": []
+  },
+  {
+    "id": "991dec219c095745",
+    "type": "ui_gauge",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "group": "94b6afd5ba24bb20",
+    "order": 5,
+    "width": 4,
+    "height": 3,
+    "gtype": "gage",
+    "title": "Exposição",
+    "label": "units",
+    "format": "{{value}}",
+    "min": 0,
+    "max": "5000",
+    "colors": [
+      "#00b500",
+      "#e6e600",
+      "#ca3838"
+    ],
+    "seg1": "",
+    "seg2": "",
+    "diff": false,
+    "className": "",
+    "x": 610,
+    "y": 560,
+    "wires": []
+  },
+  {
+    "id": "1e4409af85c68a1d",
+    "type": "ui_chart",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "group": "676cca33bde4e152",
+    "order": 5,
+    "width": 4,
+    "height": 4,
+    "label": "Humidade",
+    "chartType": "line",
+    "legend": "false",
+    "xformat": "HH:mm:ss",
+    "interpolate": "linear",
+    "nodata": "",
+    "dot": false,
+    "ymin": "0",
+    "ymax": "100",
+    "removeOlder": 1,
+    "removeOlderPoints": "",
+    "removeOlderUnit": "3600",
+    "cutout": 0,
+    "useOneColor": false,
+    "useUTC": false,
+    "colors": [
+      "#1f77b4",
+      "#aec7e8",
+      "#ff7f0e",
+      "#2ca02c",
+      "#98df8a",
+      "#d62728",
+      "#ff9896",
+      "#9467bd",
+      "#c5b0d5"
+    ],
+    "outputs": 1,
+    "useDifferentColor": false,
+    "className": "",
+    "x": 610,
+    "y": 360,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "ec649ad622f6ddfe",
+    "type": "ui_chart",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "group": "94b6afd5ba24bb20",
+    "order": 2,
+    "width": 5,
+    "height": 3,
+    "label": "Luminosidade",
+    "chartType": "line",
+    "legend": "false",
+    "xformat": "HH:mm:ss",
+    "interpolate": "linear",
+    "nodata": "",
+    "dot": false,
+    "ymin": "0",
+    "ymax": "5000",
+    "removeOlder": 1,
+    "removeOlderPoints": "",
+    "removeOlderUnit": "3600",
+    "cutout": 0,
+    "useOneColor": false,
+    "useUTC": false,
+    "colors": [
+      "#1f77b4",
+      "#aec7e8",
+      "#ff7f0e",
+      "#2ca02c",
+      "#98df8a",
+      "#d62728",
+      "#ff9896",
+      "#9467bd",
+      "#c5b0d5"
+    ],
+    "outputs": 1,
+    "useDifferentColor": false,
+    "className": "",
+    "x": 620,
+    "y": 440,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "3652227ecb0fc531",
+    "type": "ui_chart",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "group": "94b6afd5ba24bb20",
+    "order": 4,
+    "width": 5,
+    "height": 3,
+    "label": "InfraRed",
+    "chartType": "line",
+    "legend": "false",
+    "xformat": "HH:mm:ss",
+    "interpolate": "linear",
+    "nodata": "",
+    "dot": false,
+    "ymin": "0",
+    "ymax": "5000",
+    "removeOlder": 1,
+    "removeOlderPoints": "",
+    "removeOlderUnit": "3600",
+    "cutout": 0,
+    "useOneColor": false,
+    "useUTC": false,
+    "colors": [
+      "#1f77b4",
+      "#aec7e8",
+      "#ff7f0e",
+      "#2ca02c",
+      "#98df8a",
+      "#d62728",
+      "#ff9896",
+      "#9467bd",
+      "#c5b0d5"
+    ],
+    "outputs": 1,
+    "useDifferentColor": false,
+    "className": "",
+    "x": 600,
+    "y": 520,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "58bb35da92a46921",
+    "type": "ui_chart",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "group": "94b6afd5ba24bb20",
+    "order": 6,
+    "width": 5,
+    "height": 3,
+    "label": "Exposição",
+    "chartType": "line",
+    "legend": "false",
+    "xformat": "HH:mm:ss",
+    "interpolate": "linear",
+    "nodata": "",
+    "dot": false,
+    "ymin": "0",
+    "ymax": "5000",
+    "removeOlder": 1,
+    "removeOlderPoints": "",
+    "removeOlderUnit": "3600",
+    "cutout": 0,
+    "useOneColor": false,
+    "useUTC": false,
+    "colors": [
+      "#1f77b4",
+      "#aec7e8",
+      "#ff7f0e",
+      "#2ca02c",
+      "#98df8a",
+      "#d62728",
+      "#ff9896",
+      "#9467bd",
+      "#c5b0d5"
+    ],
+    "outputs": 1,
+    "useDifferentColor": false,
+    "className": "",
+    "x": 610,
+    "y": 600,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "82b328331df411c9",
+    "type": "ui_gauge",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "group": "eb16ad6afd120216",
+    "order": 2,
+    "width": 3,
+    "height": 3,
+    "gtype": "wave",
+    "title": "Chuva",
+    "label": "",
+    "format": "{{value}}",
+    "min": 0,
+    "max": "1",
+    "colors": [
+      "#ffc800",
+      "#ffc800",
+      "#0171ff"
+    ],
+    "seg1": "",
+    "seg2": "0.99",
+    "diff": false,
+    "className": "",
+    "x": 590,
+    "y": 640,
+    "wires": []
+  },
+  {
+    "id": "3267310f3a02fe0c",
+    "type": "ui_chart",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "group": "eb16ad6afd120216",
+    "order": 10,
+    "width": 5,
+    "height": 3,
+    "label": "Chuva",
+    "chartType": "line",
+    "legend": "false",
+    "xformat": "HH:mm:ss",
+    "interpolate": "step",
+    "nodata": "",
+    "dot": false,
+    "ymin": "0",
+    "ymax": "1",
+    "removeOlder": 1,
+    "removeOlderPoints": "",
+    "removeOlderUnit": "3600",
+    "cutout": 0,
+    "useOneColor": true,
+    "useUTC": false,
+    "colors": [
+      "#1f77b4",
+      "#aec7e8",
+      "#ff7f0e",
+      "#2ca02c",
+      "#98df8a",
+      "#d62728",
+      "#ff9896",
+      "#9467bd",
+      "#c5b0d5"
+    ],
+    "outputs": 1,
+    "useDifferentColor": false,
+    "className": "",
+    "x": 590,
+    "y": 680,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "b6b4c8f28904a73c",
+    "type": "ui_gauge",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "group": "c84845bbe6aed1eb",
+    "order": 2,
+    "width": 3,
+    "height": 3,
+    "gtype": "donut",
+    "title": "Qualidade do Ar",
+    "label": "IQA",
+    "format": "{{value}}",
+    "min": 0,
+    "max": "200",
+    "colors": [
+      "#27d327",
+      "#d4d40c",
+      "#8a1919"
+    ],
+    "seg1": "49",
+    "seg2": "149",
+    "diff": false,
+    "className": "",
+    "x": 620,
+    "y": 720,
+    "wires": []
+  },
+  {
+    "id": "881f44ecbbac5502",
+    "type": "ui_chart",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "group": "c84845bbe6aed1eb",
+    "order": 10,
+    "width": 5,
+    "height": 3,
+    "label": "Qualidade do Ar",
+    "chartType": "line",
+    "legend": "false",
+    "xformat": "HH:mm:ss",
+    "interpolate": "linear",
+    "nodata": "",
+    "dot": false,
+    "ymin": "0",
+    "ymax": "200",
+    "removeOlder": 1,
+    "removeOlderPoints": "",
+    "removeOlderUnit": "3600",
+    "cutout": 0,
+    "useOneColor": false,
+    "useUTC": false,
+    "colors": [
+      "#1f77b4",
+      "#aec7e8",
+      "#ff7f0e",
+      "#2ca02c",
+      "#98df8a",
+      "#d62728",
+      "#ff9896",
+      "#9467bd",
+      "#c5b0d5"
+    ],
+    "outputs": 1,
+    "useDifferentColor": false,
+    "className": "",
+    "x": 620,
+    "y": 760,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "2acd316afde3065c",
+    "type": "link in",
+    "z": "11c28ff8d754c8cf",
+    "name": "link in 1",
+    "links": [
+      "4f8afca32e8a0176"
+    ],
+    "x": 335,
+    "y": 240,
+    "wires": [
+      [
+        "ce792db6be777e98"
+      ]
+    ]
+  },
+  {
+    "id": "4d4e51ef83722019",
+    "type": "link in",
+    "z": "11c28ff8d754c8cf",
+    "name": "link in 2",
+    "links": [
+      "cea3cee9804b2ad7",
+      "ef846064b6460add"
+    ],
+    "x": 335,
+    "y": 280,
+    "wires": [
+      [
+        "764acc5144526a51"
+      ]
+    ]
+  },
+  {
+    "id": "6338fcbc305318fa",
+    "type": "link in",
+    "z": "11c28ff8d754c8cf",
+    "name": "link in 3",
+    "links": [
+      "76331fd9675da3e4"
+    ],
+    "x": 335,
+    "y": 320,
+    "wires": [
+      [
+        "017afd48e93e87ba"
+      ]
+    ]
+  },
+  {
+    "id": "628539a533627940",
+    "type": "link in",
+    "z": "11c28ff8d754c8cf",
+    "name": "link in 4",
+    "links": [
+      "176ff3d08f18cae9",
+      "063a586e765c215e"
+    ],
+    "x": 335,
+    "y": 360,
+    "wires": [
+      [
+        "1e4409af85c68a1d"
+      ]
+    ]
+  },
+  {
+    "id": "c1b2b988f8779d83",
+    "type": "link in",
+    "z": "11c28ff8d754c8cf",
+    "name": "link in 5",
+    "links": [
+      "9ff06eada649eeae"
+    ],
+    "x": 335,
+    "y": 400,
+    "wires": [
+      [
+        "84357fe663b2647b"
+      ]
+    ]
+  },
+  {
+    "id": "f39680f06e92786e",
+    "type": "link in",
+    "z": "11c28ff8d754c8cf",
+    "name": "link in 6",
+    "links": [
+      "c8a13d94f3c07ea3",
+      "19410b2733dbfd58"
+    ],
+    "x": 335,
+    "y": 440,
+    "wires": [
+      [
+        "ec649ad622f6ddfe"
+      ]
+    ]
+  },
+  {
+    "id": "9f834652772dc799",
+    "type": "link in",
+    "z": "11c28ff8d754c8cf",
+    "name": "link in 7",
+    "links": [
+      "832ca47bed3a8629"
+    ],
+    "x": 335,
+    "y": 480,
+    "wires": [
+      [
+        "9c42b88e17693d6c"
+      ]
+    ]
+  },
+  {
+    "id": "3907af639caa19e2",
+    "type": "link in",
+    "z": "11c28ff8d754c8cf",
+    "name": "link in 8",
+    "links": [
+      "fb129484a61b38cb",
+      "8e1db80794f916fb"
+    ],
+    "x": 335,
+    "y": 520,
+    "wires": [
+      [
+        "3652227ecb0fc531"
+      ]
+    ]
+  },
+  {
+    "id": "235024700493fd23",
+    "type": "link in",
+    "z": "11c28ff8d754c8cf",
+    "name": "link in 9",
+    "links": [
+      "087cc8a5c5762f13"
+    ],
+    "x": 335,
+    "y": 560,
+    "wires": [
+      [
+        "991dec219c095745"
+      ]
+    ]
+  },
+  {
+    "id": "b7907e41d962630d",
+    "type": "link in",
+    "z": "11c28ff8d754c8cf",
+    "name": "link in 10",
+    "links": [
+      "74e2fe1b2d8d999a",
+      "d28824632e0fb111"
+    ],
+    "x": 335,
+    "y": 600,
+    "wires": [
+      [
+        "58bb35da92a46921"
+      ]
+    ]
+  },
+  {
+    "id": "5e5318a02220f2ce",
+    "type": "link in",
+    "z": "11c28ff8d754c8cf",
+    "name": "link in 11",
+    "links": [
+      "28fc8d410825088a"
+    ],
+    "x": 335,
+    "y": 640,
+    "wires": [
+      [
+        "82b328331df411c9"
+      ]
+    ]
+  },
+  {
+    "id": "6fab1cca075710b7",
+    "type": "link in",
+    "z": "11c28ff8d754c8cf",
+    "name": "link in 12",
+    "links": [
+      "39e1f86b2167a1c4",
+      "3ec90e19ec77ccde"
+    ],
+    "x": 335,
+    "y": 680,
+    "wires": [
+      [
+        "3267310f3a02fe0c"
+      ]
+    ]
+  },
+  {
+    "id": "528f1c51b4749cd3",
+    "type": "link in",
+    "z": "11c28ff8d754c8cf",
+    "name": "link in 13",
+    "links": [
+      "36710c5498b9b45c"
+    ],
+    "x": 335,
+    "y": 720,
+    "wires": [
+      [
+        "b6b4c8f28904a73c"
+      ]
+    ]
+  },
+  {
+    "id": "85303f793c8b19a2",
+    "type": "link in",
+    "z": "11c28ff8d754c8cf",
+    "name": "link in 14",
+    "links": [
+      "21c6bdc8121d2571",
+      "0f91e0e22950a683"
+    ],
+    "x": 335,
+    "y": 760,
+    "wires": [
+      [
+        "881f44ecbbac5502"
+      ]
+    ]
+  },
+  {
+    "id": "ad2ad6d8b09e4166",
+    "type": "ui_gauge",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "group": "737897e4dc1ab393",
+    "order": 1,
+    "width": 5,
+    "height": 3,
+    "gtype": "gage",
+    "title": "Distancia Frontal",
+    "label": "cm",
+    "format": "{{value}}",
+    "min": 0,
+    "max": "4000",
+    "colors": [
+      "#b30000",
+      "#e6e600",
+      "#3acb3c"
+    ],
+    "seg1": "50",
+    "seg2": "150",
+    "diff": false,
+    "className": "",
+    "x": 1490,
+    "y": 240,
+    "wires": []
+  },
+  {
+    "id": "b802a7234abf9d0a",
+    "type": "ui_gauge",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "group": "737897e4dc1ab393",
+    "order": 7,
+    "width": 5,
+    "height": 3,
+    "gtype": "gage",
+    "title": "Distancia Traseira",
+    "label": "cm",
+    "format": "{{value}}",
+    "min": 0,
+    "max": "4000",
+    "colors": [
+      "#b30000",
+      "#e6e600",
+      "#3acb4a"
+    ],
+    "seg1": "50",
+    "seg2": "150",
+    "diff": false,
+    "className": "",
+    "x": 1490,
+    "y": 320,
+    "wires": []
+  },
+  {
+    "id": "ca68e976590ca7c7",
+    "type": "ui_chart",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "group": "737897e4dc1ab393",
+    "order": 3,
+    "width": 8,
+    "height": 3,
+    "label": "Distancia Traseira",
+    "chartType": "line",
+    "legend": "false",
+    "xformat": "HH:mm:ss",
+    "interpolate": "linear",
+    "nodata": "",
+    "dot": false,
+    "ymin": "0",
+    "ymax": "4000",
+    "removeOlder": 1,
+    "removeOlderPoints": "",
+    "removeOlderUnit": "3600",
+    "cutout": 0,
+    "useOneColor": false,
+    "useUTC": false,
+    "colors": [
+      "#1f77b4",
+      "#aec7e8",
+      "#ff7f0e",
+      "#2ca02c",
+      "#98df8a",
+      "#d62728",
+      "#ff9896",
+      "#9467bd",
+      "#c5b0d5"
+    ],
+    "outputs": 1,
+    "useDifferentColor": false,
+    "className": "",
+    "x": 1490,
+    "y": 360,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "7ff3516079c18bce",
+    "type": "ui_chart",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "group": "737897e4dc1ab393",
+    "order": 9,
+    "width": 8,
+    "height": 3,
+    "label": "Distancia Frontal",
+    "chartType": "line",
+    "legend": "false",
+    "xformat": "HH:mm:ss",
+    "interpolate": "linear",
+    "nodata": "",
+    "dot": false,
+    "ymin": "0",
+    "ymax": "1050",
+    "removeOlder": 1,
+    "removeOlderPoints": "",
+    "removeOlderUnit": "3600",
+    "cutout": 0,
+    "useOneColor": false,
+    "useUTC": false,
+    "colors": [
+      "#1f77b4",
+      "#aec7e8",
+      "#ff7f0e",
+      "#2ca02c",
+      "#98df8a",
+      "#d62728",
+      "#ff9896",
+      "#9467bd",
+      "#c5b0d5"
+    ],
+    "outputs": 1,
+    "useDifferentColor": false,
+    "className": "",
+    "x": 1490,
+    "y": 280,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "5fce4d0ed75bd758",
+    "type": "ui_gauge",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "group": "141647100bb866c4",
+    "order": 2,
+    "width": 4,
+    "height": 3,
+    "gtype": "gage",
+    "title": "Velocidade",
+    "label": "Km/h",
+    "format": "{{value}}",
+    "min": 0,
+    "max": "40",
+    "colors": [
+      "#00b500",
+      "#e6e600",
+      "#ca3838"
+    ],
+    "seg1": "15",
+    "seg2": "25",
+    "diff": false,
+    "className": "",
+    "x": 1470,
+    "y": 400,
+    "wires": []
+  },
+  {
+    "id": "ad11ce2239948fa3",
+    "type": "ui_chart",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "group": "141647100bb866c4",
+    "order": 9,
+    "width": 6,
+    "height": 3,
+    "label": "Velocidade",
+    "chartType": "line",
+    "legend": "false",
+    "xformat": "HH:mm:ss",
+    "interpolate": "linear",
+    "nodata": "",
+    "dot": false,
+    "ymin": "0",
+    "ymax": "1050",
+    "removeOlder": 1,
+    "removeOlderPoints": "",
+    "removeOlderUnit": "3600",
+    "cutout": 0,
+    "useOneColor": false,
+    "useUTC": false,
+    "colors": [
+      "#1f77b4",
+      "#aec7e8",
+      "#ff7f0e",
+      "#2ca02c",
+      "#98df8a",
+      "#d62728",
+      "#ff9896",
+      "#9467bd",
+      "#c5b0d5"
+    ],
+    "outputs": 1,
+    "useDifferentColor": false,
+    "className": "",
+    "x": 1470,
+    "y": 440,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "8d535e64dc86ec6b",
+    "type": "ui_gauge",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "group": "20af8eb8b9d370a2",
+    "order": 2,
+    "width": 4,
+    "height": 3,
+    "gtype": "gage",
+    "title": "Inclinação",
+    "label": "º",
+    "format": "{{value}}",
+    "min": 0,
+    "max": "90",
+    "colors": [
+      "#00b500",
+      "#e6e600",
+      "#ca3838"
+    ],
+    "seg1": "10",
+    "seg2": "30",
+    "diff": false,
+    "className": "",
+    "x": 1470,
+    "y": 480,
+    "wires": []
+  },
+  {
+    "id": "a733b7763685146c",
+    "type": "ui_chart",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "group": "20af8eb8b9d370a2",
+    "order": 9,
+    "width": 6,
+    "height": 3,
+    "label": "Inclinação",
+    "chartType": "line",
+    "legend": "false",
+    "xformat": "HH:mm:ss",
+    "interpolate": "linear",
+    "nodata": "",
+    "dot": false,
+    "ymin": "0",
+    "ymax": "90",
+    "removeOlder": 1,
+    "removeOlderPoints": "",
+    "removeOlderUnit": "3600",
+    "cutout": 0,
+    "useOneColor": false,
+    "useUTC": false,
+    "colors": [
+      "#1f77b4",
+      "#aec7e8",
+      "#ff7f0e",
+      "#2ca02c",
+      "#98df8a",
+      "#d62728",
+      "#ff9896",
+      "#9467bd",
+      "#c5b0d5"
+    ],
+    "outputs": 1,
+    "useDifferentColor": false,
+    "className": "",
+    "x": 1470,
+    "y": 520,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "8d19a0634e8bf98f",
+    "type": "link in",
+    "z": "11c28ff8d754c8cf",
+    "name": "link in 15",
+    "links": [
+      "b97cf3fa365d3736"
+    ],
+    "x": 1275,
+    "y": 240,
+    "wires": [
+      [
+        "ad2ad6d8b09e4166"
+      ]
+    ]
+  },
+  {
+    "id": "b5993e19c61e02d2",
+    "type": "link in",
+    "z": "11c28ff8d754c8cf",
+    "name": "link in 16",
+    "links": [
+      "96ebd5bbd49f106f",
+      "164c0ad0db302d97"
+    ],
+    "x": 1275,
+    "y": 280,
+    "wires": [
+      [
+        "7ff3516079c18bce"
+      ]
+    ]
+  },
+  {
+    "id": "04cdb0cb0c7488e6",
+    "type": "link in",
+    "z": "11c28ff8d754c8cf",
+    "name": "link in 17",
+    "links": [
+      "9f30d69b15fde63b"
+    ],
+    "x": 1275,
+    "y": 320,
+    "wires": [
+      [
+        "b802a7234abf9d0a"
+      ]
+    ]
+  },
+  {
+    "id": "894203e95cc7da2c",
+    "type": "link in",
+    "z": "11c28ff8d754c8cf",
+    "name": "link in 18",
+    "links": [
+      "3ed38663f293dec2",
+      "e8f0b64aa0c8c167"
+    ],
+    "x": 1275,
+    "y": 360,
+    "wires": [
+      [
+        "ca68e976590ca7c7"
+      ]
+    ]
+  },
+  {
+    "id": "bae887b6c4fb00d7",
+    "type": "link in",
+    "z": "11c28ff8d754c8cf",
+    "name": "link in 19",
+    "links": [
+      "7a49eca4cef3bfde"
+    ],
+    "x": 1275,
+    "y": 400,
+    "wires": [
+      [
+        "5fce4d0ed75bd758"
+      ]
+    ]
+  },
+  {
+    "id": "8dee95923299c080",
+    "type": "link in",
+    "z": "11c28ff8d754c8cf",
+    "name": "link in 20",
+    "links": [
+      "424c4042534a9dd8",
+      "610a0cae959922c4"
+    ],
+    "x": 1275,
+    "y": 440,
+    "wires": [
+      [
+        "ad11ce2239948fa3"
+      ]
+    ]
+  },
+  {
+    "id": "9b9c3520b5178bd2",
+    "type": "link in",
+    "z": "11c28ff8d754c8cf",
+    "name": "link in 21",
+    "links": [
+      "918ac3ee69e95ada"
+    ],
+    "x": 1275,
+    "y": 480,
+    "wires": [
+      [
+        "8d535e64dc86ec6b"
+      ]
+    ]
+  },
+  {
+    "id": "7a6b1a248adc1449",
+    "type": "link in",
+    "z": "11c28ff8d754c8cf",
+    "name": "link in 22",
+    "links": [
+      "045dea6bb07298bb",
+      "0beecd3c227ba2c2"
+    ],
+    "x": 1275,
+    "y": 520,
+    "wires": [
+      [
+        "a733b7763685146c"
+      ]
+    ]
+  },
+  {
+    "id": "a374bbe6bb09effd",
+    "type": "ui_list",
+    "z": "11c28ff8d754c8cf",
+    "group": "3d31704e8de89fcb",
+    "name": "LOG",
+    "order": 1,
+    "width": 27,
+    "height": 9,
+    "lineType": "two",
+    "actionType": "none",
+    "allowHTML": false,
+    "outputs": 0,
+    "topic": "",
+    "x": 710,
+    "y": 800,
+    "wires": []
+  },
+  {
+    "id": "549e8ddfb5f51aab",
+    "type": "link in",
+    "z": "11c28ff8d754c8cf",
+    "name": "link in 23",
+    "links": [
+      "2df76ecfde7a77ae"
+    ],
+    "x": 335,
+    "y": 800,
+    "wires": [
+      [
+        "7c3f4020dc01f731"
+      ]
+    ]
+  },
+  {
+    "id": "97292b6199d661e0",
+    "type": "ui_list",
+    "z": "11c28ff8d754c8cf",
+    "group": "17cc6150ced69525",
+    "name": "LOG",
+    "order": 1,
+    "width": 26,
+    "height": 8,
+    "lineType": "two",
+    "actionType": "none",
+    "allowHTML": false,
+    "outputs": 0,
+    "topic": "",
+    "x": 1650,
+    "y": 560,
+    "wires": []
+  },
+  {
+    "id": "30b8011584ad207e",
+    "type": "link in",
+    "z": "11c28ff8d754c8cf",
+    "name": "link in 24",
+    "links": [
+      "907ab766b787943e"
+    ],
+    "x": 1275,
+    "y": 560,
+    "wires": [
+      [
+        "a276b65c64e71761"
+      ]
+    ]
+  },
+  {
+    "id": "a2fa44d5a782a632",
+    "type": "ui_list",
+    "z": "11c28ff8d754c8cf",
+    "group": "50cf1f1a866f0a62",
+    "name": "LOG",
+    "order": 1,
+    "width": 6,
+    "height": 9,
+    "lineType": "two",
+    "actionType": "none",
+    "allowHTML": false,
+    "outputs": 0,
+    "topic": "",
+    "x": 950,
+    "y": 920,
+    "wires": []
+  },
+  {
+    "id": "e7981c8db2077947",
+    "type": "mqtt out",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "topic": "/your-unique-lab-robot/RX/Buzzer",
+    "qos": "",
+    "retain": "",
+    "respTopic": "",
+    "contentType": "",
+    "userProps": "",
+    "correl": "",
+    "expiry": "",
+    "broker": "268acf4a8432691b",
+    "x": 810,
+    "y": 1640,
+    "wires": []
+  },
+  {
+    "id": "497db02449dea9c5",
+    "type": "mqtt out",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "topic": "/your-unique-lab-robot/RX/Led",
+    "qos": "",
+    "retain": "",
+    "respTopic": "",
+    "contentType": "",
+    "userProps": "",
+    "correl": "",
+    "expiry": "",
+    "broker": "268acf4a8432691b",
+    "x": 800,
+    "y": 1720,
+    "wires": []
+  },
+  {
+    "id": "a90e4bf144d0a396",
+    "type": "ui_button",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "group": "b0842edc17a666ba",
+    "order": 10,
+    "width": 3,
+    "height": 1,
+    "passthru": false,
+    "label": "Buzzer",
+    "tooltip": "",
+    "color": "",
+    "bgcolor": "",
+    "className": "",
+    "icon": "",
+    "payload": "buzzer_node",
+    "payloadType": "str",
+    "topic": "topic",
+    "topicType": "msg",
+    "x": 370,
+    "y": 1640,
+    "wires": [
+      [
+        "e7981c8db2077947",
+        "5ccdf7985b4607f0"
+      ]
+    ]
+  },
+  {
+    "id": "37da25897aa0b7fd",
+    "type": "ui_switch",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "label": "LEDs ON/OFF",
+    "tooltip": "",
+    "group": "b0842edc17a666ba",
+    "order": 7,
+    "width": 7,
+    "height": 1,
+    "passthru": true,
+    "decouple": "false",
+    "topic": "topic",
+    "topicType": "msg",
+    "style": "",
+    "onvalue": "true",
+    "onvalueType": "bool",
+    "onicon": "",
+    "oncolor": "",
+    "offvalue": "false",
+    "offvalueType": "bool",
+    "officon": "",
+    "offcolor": "",
+    "animate": false,
+    "className": "",
+    "x": 400,
+    "y": 1720,
+    "wires": [
+      [
+        "497db02449dea9c5",
+        "5ccdf7985b4607f0"
+      ]
+    ]
+  },
+  {
+    "id": "842aebd454f7f8c4",
+    "type": "ui_button",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "group": "3a2a509e48cb8948",
+    "order": 6,
+    "width": 4,
+    "height": 1,
+    "passthru": false,
+    "label": "BACKWARDS",
+    "tooltip": "",
+    "color": "",
+    "bgcolor": "",
+    "className": "",
+    "icon": "",
+    "payload": "DOWN",
+    "payloadType": "str",
+    "topic": "topic",
+    "topicType": "msg",
+    "x": 400,
+    "y": 1000,
+    "wires": [
+      [
+        "dff46ecb6a3a3560",
+        "5ccdf7985b4607f0"
+      ]
+    ]
+  },
+  {
+    "id": "4b1d8c3035440d64",
+    "type": "ui_button",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "group": "3a2a509e48cb8948",
+    "order": 2,
+    "width": 4,
+    "height": 1,
+    "passthru": false,
+    "label": "FORWARD",
+    "tooltip": "",
+    "color": "",
+    "bgcolor": "",
+    "className": "",
+    "icon": "",
+    "payload": "UP",
+    "payloadType": "str",
+    "topic": "topic",
+    "topicType": "msg",
+    "x": 390,
+    "y": 1080,
+    "wires": [
+      [
+        "74a9302b702e1c5f",
+        "5ccdf7985b4607f0"
+      ]
+    ]
+  },
+  {
+    "id": "1b2bdbc4d9e16f2a",
+    "type": "ui_button",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "group": "3a2a509e48cb8948",
+    "order": 5,
+    "width": 4,
+    "height": 1,
+    "passthru": false,
+    "label": "LEFT",
+    "tooltip": "",
+    "color": "",
+    "bgcolor": "",
+    "className": "",
+    "icon": "",
+    "payload": "LEFT",
+    "payloadType": "str",
+    "topic": "topic",
+    "topicType": "msg",
+    "x": 370,
+    "y": 1160,
+    "wires": [
+      [
+        "4ee6740fc7f47c3b",
+        "5ccdf7985b4607f0"
+      ]
+    ]
+  },
+  {
+    "id": "c3aecf4ce5a3eafa",
+    "type": "ui_button",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "group": "3a2a509e48cb8948",
+    "order": 7,
+    "width": 4,
+    "height": 1,
+    "passthru": false,
+    "label": "RIGHT",
+    "tooltip": "",
+    "color": "",
+    "bgcolor": "",
+    "className": "",
+    "icon": "",
+    "payload": "RIGHT",
+    "payloadType": "str",
+    "topic": "topic",
+    "topicType": "msg",
+    "x": 370,
+    "y": 1240,
+    "wires": [
+      [
+        "af16aa6771d4c3ca",
+        "5ccdf7985b4607f0"
+      ]
+    ]
+  },
+  {
+    "id": "c91998a80518ed9d",
+    "type": "ui_text_input",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "label": "Mensagem MOV",
+    "tooltip": "",
+    "group": "3a2a509e48cb8948",
+    "order": 12,
+    "width": 12,
+    "height": 2,
+    "passthru": true,
+    "mode": "text",
+    "delay": "0",
+    "topic": "payload",
+    "sendOnBlur": true,
+    "className": "lcd_screen",
+    "topicType": "msg",
+    "x": 410,
+    "y": 1480,
+    "wires": [
+      [
+        "5ccdf7985b4607f0",
+        "52163a64845386c8"
+      ]
+    ]
+  },
+  {
+    "id": "17f41a395e384da5",
+    "type": "mqtt out",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "topic": "/your-unique-lab-robot/RX/MOV_MSG",
+    "qos": "",
+    "retain": "",
+    "respTopic": "",
+    "contentType": "",
+    "userProps": "",
+    "correl": "",
+    "expiry": "",
+    "broker": "268acf4a8432691b",
+    "x": 910,
+    "y": 1480,
+    "wires": []
+  },
+  {
+    "id": "dff46ecb6a3a3560",
+    "type": "mqtt out",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "topic": "/your-unique-lab-robot/RX/Backwards",
+    "qos": "",
+    "retain": "",
+    "respTopic": "",
+    "contentType": "",
+    "userProps": "",
+    "correl": "",
+    "expiry": "",
+    "broker": "268acf4a8432691b",
+    "x": 830,
+    "y": 1000,
+    "wires": []
+  },
+  {
+    "id": "74a9302b702e1c5f",
+    "type": "mqtt out",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "topic": "/your-unique-lab-robot/RX/Forward",
+    "qos": "",
+    "retain": "",
+    "respTopic": "",
+    "contentType": "",
+    "userProps": "",
+    "correl": "",
+    "expiry": "",
+    "broker": "268acf4a8432691b",
+    "x": 820,
+    "y": 1080,
+    "wires": []
+  },
+  {
+    "id": "4ee6740fc7f47c3b",
+    "type": "mqtt out",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "topic": "/your-unique-lab-robot/RX/Left",
+    "qos": "",
+    "retain": "",
+    "respTopic": "",
+    "contentType": "",
+    "userProps": "",
+    "correl": "",
+    "expiry": "",
+    "broker": "268acf4a8432691b",
+    "x": 800,
+    "y": 1160,
+    "wires": []
+  },
+  {
+    "id": "af16aa6771d4c3ca",
+    "type": "mqtt out",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "topic": "/your-unique-lab-robot/RX/Right",
+    "qos": "",
+    "retain": "",
+    "respTopic": "",
+    "contentType": "",
+    "userProps": "",
+    "correl": "",
+    "expiry": "",
+    "broker": "268acf4a8432691b",
+    "x": 810,
+    "y": 1240,
+    "wires": []
+  },
+  {
+    "id": "5ccdf7985b4607f0",
+    "type": "function",
+    "z": "11c28ff8d754c8cf",
+    "name": "Formatar Lista",
+    "func": "// Recupera a lista atual do contexto do fluxo, ou inicializa uma lista vazia se não existir\nlet lista = context.get('lista') || [];\n\n// Adiciona a nova mensagem recebida à lista\nlista.push({\n    time: new Date().toLocaleString(), // Adiciona um timestamp legível\n    value: msg.payload // Valor da mensagem recebida\n});\n\n// Mantém apenas as últimas 10 mensagens\nif (lista.length > 15) {\n    lista.shift();\n}\n\n// Atualiza a lista no contexto do fluxo\ncontext.set('lista', lista);\n\n// Formata a lista para exibição no nó ui_list\nmsg.payload = lista.map(item => ({\n    title: `Tempo: ${item.time}`,\n    description: `Value: ${item.value}`\n}));\n\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 760,
+    "y": 920,
+    "wires": [
+      [
+        "a2fa44d5a782a632"
+      ]
+    ]
+  },
+  {
+    "id": "4829a3dd84d99a70",
+    "type": "link in",
+    "z": "11c28ff8d754c8cf",
+    "name": "link in 25",
+    "links": [],
+    "x": 335,
+    "y": 920,
+    "wires": [
+      [
+        "5ccdf7985b4607f0"
+      ]
+    ]
+  },
+  {
+    "id": "d33b878fd9515c0d",
+    "type": "ui_button",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "group": "3a2a509e48cb8948",
+    "order": 21,
+    "width": 4,
+    "height": 1,
+    "passthru": false,
+    "label": "MOV 2",
+    "tooltip": "",
+    "color": "",
+    "bgcolor": "",
+    "className": "",
+    "icon": "",
+    "payload": "MOV2",
+    "payloadType": "str",
+    "topic": "topic",
+    "topicType": "msg",
+    "x": 370,
+    "y": 1400,
+    "wires": [
+      [
+        "956447a3851c1fac",
+        "5ccdf7985b4607f0"
+      ]
+    ]
+  },
+  {
+    "id": "9b59c12226b85026",
+    "type": "ui_button",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "group": "3a2a509e48cb8948",
+    "order": 19,
+    "width": 4,
+    "height": 1,
+    "passthru": false,
+    "label": "MOV 1",
+    "tooltip": "",
+    "color": "",
+    "bgcolor": "",
+    "className": "",
+    "icon": "",
+    "payload": "MOV1",
+    "payloadType": "str",
+    "topic": "topic",
+    "topicType": "msg",
+    "x": 370,
+    "y": 1320,
+    "wires": [
+      [
+        "cf0dcfc777d249de",
+        "5ccdf7985b4607f0"
+      ]
+    ]
+  },
+  {
+    "id": "cf0dcfc777d249de",
+    "type": "mqtt out",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "topic": "/your-unique-lab-robot/RX/MOV1",
+    "qos": "",
+    "retain": "",
+    "respTopic": "",
+    "contentType": "",
+    "userProps": "",
+    "correl": "",
+    "expiry": "",
+    "broker": "268acf4a8432691b",
+    "x": 810,
+    "y": 1320,
+    "wires": []
+  },
+  {
+    "id": "956447a3851c1fac",
+    "type": "mqtt out",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "topic": "/your-unique-lab-robot/RX/MOV2",
+    "qos": "",
+    "retain": "",
+    "respTopic": "",
+    "contentType": "",
+    "userProps": "",
+    "correl": "",
+    "expiry": "",
+    "broker": "268acf4a8432691b",
+    "x": 810,
+    "y": 1400,
+    "wires": []
+  },
+  {
+    "id": "7c3f4020dc01f731",
+    "type": "function",
+    "z": "11c28ff8d754c8cf",
+    "name": "Criar Lista Atmosféricos",
+    "func": "// Recupera a lista atual do contexto do fluxo, ou inicializa uma lista vazia se não existir\nlet lista = context.get('lista') || [];\n\n// Adiciona a nova mensagem recebida à lista\nlista.push({\n    time: msg.payload.time, // Tempo da mensagem\n    tipo: msg.payload.tipo, // Tipo da mensagem\n    value: msg.payload.valor // Valor da mensagem\n});\n\n// Mantém apenas as últimas 15 mensagens\nif (lista.length > 10) {\n    lista.shift();\n}\n\n// Atualiza a lista no contexto do fluxo\ncontext.set('lista', lista);\n\n// Formata a lista para exibição no nó ui_list\nmsg.payload = lista.map(item => ({\n    title: `Tempo: ${item.time}, Tipo: ${item.tipo}, Valor: ${item.value}`,\n    description: \"\" // Deixa a descrição vazia, tudo está no título\n}));\n\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 490,
+    "y": 800,
+    "wires": [
+      [
+        "a374bbe6bb09effd"
+      ]
+    ]
+  },
+  {
+    "id": "a276b65c64e71761",
+    "type": "function",
+    "z": "11c28ff8d754c8cf",
+    "name": "Criar Lista Movimento",
+    "func": "// Recupera a lista atual do contexto do fluxo, ou inicializa uma lista vazia se não existir\nlet lista = context.get('lista') || [];\n\n// Adiciona a nova mensagem recebida à lista\nlista.push({\n    time: msg.payload.time, // Tempo da mensagem\n    tipo: msg.payload.tipo, // Tipo da mensagem\n    value: msg.payload.valor // Valor da mensagem\n});\n\n// Mantém apenas as últimas 15 mensagens\nif (lista.length > 10) {\n    lista.shift();\n}\n\n// Atualiza a lista no contexto do fluxo\ncontext.set('lista', lista);\n\n// Formata a lista para exibição no nó ui_list\nmsg.payload = lista.map(item => ({\n    title: `Tempo: ${item.time}, Tipo: ${item.tipo}, Valor: ${item.value}`,\n    description: \"\" // Deixa a descrição vazia, tudo está no título\n}));\n\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1440,
+    "y": 560,
+    "wires": [
+      [
+        "97292b6199d661e0"
+      ]
+    ]
+  },
+  {
+    "id": "169a8bf5ce9887dc",
+    "type": "ui_slider",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "label": "Velocidade Motor",
+    "tooltip": "",
+    "group": "b0842edc17a666ba",
+    "order": 5,
+    "width": 0,
+    "height": 0,
+    "passthru": true,
+    "outs": "all",
+    "topic": "payload",
+    "topicType": "msg",
+    "min": "200",
+    "max": "255",
+    "step": "5",
+    "className": "",
+    "x": 410,
+    "y": 1560,
+    "wires": [
+      [
+        "ee06faf1f24fd0d4",
+        "5ccdf7985b4607f0"
+      ]
+    ]
+  },
+  {
+    "id": "ee06faf1f24fd0d4",
+    "type": "mqtt out",
+    "z": "11c28ff8d754c8cf",
+    "name": "",
+    "topic": "/your-unique-lab-robot/RX/Motor",
+    "qos": "",
+    "retain": "",
+    "respTopic": "",
+    "contentType": "",
+    "userProps": "",
+    "correl": "",
+    "expiry": "",
+    "broker": "268acf4a8432691b",
+    "x": 810,
+    "y": 1560,
+    "wires": []
+  },
+  {
+    "id": "52163a64845386c8",
+    "type": "function",
+    "z": "11c28ff8d754c8cf",
+    "name": "Mudar payload",
+    "func": "// Modifica o payload para incluir \"Mov_\" no início e \"_MSG\" no fim\nmsg.payload = \"Mov_\" + msg.payload + \"_MSG\";\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 640,
+    "y": 1480,
+    "wires": [
+      [
+        "17f41a395e384da5"
+      ]
+    ]
+  },
+  {
+    "id": "12a614e4631ebcf6",
+    "type": "mqtt in",
+    "z": "023c4fabe50e1cdd",
+    "name": "",
+    "topic": "/your-unique-lab-robot/Gas",
+    "qos": "2",
+    "datatype": "auto-detect",
+    "broker": "268acf4a8432691b",
+    "nl": false,
+    "rap": true,
+    "rh": 0,
+    "inputs": 0,
+    "x": 270,
+    "y": 140,
+    "wires": [
+      [
+        "9b1d80ced7420714"
+      ]
+    ]
+  },
+  {
+    "id": "9b1d80ced7420714",
+    "type": "function",
+    "z": "023c4fabe50e1cdd",
+    "name": "Adiciona Gas",
+    "func": "let value = msg.payload;\nmsg.payload = {\n    \"tipo\": \"gas\",\n    \"valor\": value,\n    \"time\": new Date().toISOString() \n};\nmsg.operation = \"insertOne\"\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 730,
+    "y": 140,
+    "wires": [
+      [
+        "86e19a98de3008b2",
+        "5395691c66bd91dd"
+      ]
+    ]
+  },
+  {
+    "id": "86e19a98de3008b2",
+    "type": "mongodb4",
+    "z": "023c4fabe50e1cdd",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "",
+    "x": 1110,
+    "y": 140,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "7304310e2fbe8c0e",
+    "type": "ui_list",
+    "z": "023c4fabe50e1cdd",
+    "group": "b4762c254cf7a60a",
+    "name": "LOG",
+    "order": 4,
+    "width": 11,
+    "height": 10,
+    "lineType": "two",
+    "actionType": "none",
+    "allowHTML": false,
+    "outputs": 0,
+    "topic": "",
+    "x": 1310,
+    "y": 240,
+    "wires": []
+  },
+  {
+    "id": "5395691c66bd91dd",
+    "type": "function",
+    "z": "023c4fabe50e1cdd",
+    "name": "Criar Lista GuardBot",
+    "func": "// Recupera a lista atual do contexto do fluxo, ou inicializa uma lista vazia se não existir\nlet lista = context.get('lista') || [];\n\n// Adiciona a nova mensagem recebida à lista\nlista.push({\n    time: msg.payload.time, // Tempo da mensagem\n    tipo: msg.payload.tipo, // Tipo da mensagem\n    value: msg.payload.valor // Valor da mensagem\n});\n\n// Mantém apenas as últimas 15 mensagens\nif (lista.length > 10) {\n    lista.shift();\n}\n\n// Atualiza a lista no contexto do fluxo\ncontext.set('lista', lista);\n\n// Formata a lista para exibição no nó ui_list\nmsg.payload = lista.map(item => ({\n    title: `Tempo: ${item.time}, Tipo: ${item.tipo}, Valor: ${item.value}`,\n    description: \"\" // Deixa a descrição vazia, tudo está no título\n}));\n\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1060,
+    "y": 240,
+    "wires": [
+      [
+        "7304310e2fbe8c0e"
+      ]
+    ]
+  },
+  {
+    "id": "4410f68da1c789c6",
+    "type": "function",
+    "z": "023c4fabe50e1cdd",
+    "name": "12",
+    "func": "let now = new Date();\nlet pastTime = new Date(now.getTime() - (12 * 60 * 60 * 1000)).toISOString(); // 12 horas atrás\n\nmsg.pastTime = pastTime; // Adiciona o timestamp limite à mensagem\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 830,
+    "y": 600,
+    "wires": [
+      [
+        "0c05efaa154425b1"
+      ]
+    ]
+  },
+  {
+    "id": "c075edac21e576af",
+    "type": "function",
+    "z": "023c4fabe50e1cdd",
+    "name": "1",
+    "func": "let now = new Date();\nlet pastTime = new Date(now.getTime() - (1 * 60 * 60 * 1000)).toISOString(); // 1 hora atrás\n\nmsg.pastTime = pastTime; // Adiciona o timestamp limite à mensagem\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 830,
+    "y": 560,
+    "wires": [
+      [
+        "13ba16973c702858"
+      ]
+    ]
+  },
+  {
+    "id": "0f114e29b3b2f30b",
+    "type": "switch",
+    "z": "023c4fabe50e1cdd",
+    "name": "",
+    "property": "payload",
+    "propertyType": "msg",
+    "rules": [
+      {
+        "t": "false"
+      },
+      {
+        "t": "true"
+      }
+    ],
+    "checkall": "true",
+    "repair": false,
+    "outputs": 2,
+    "x": 690,
+    "y": 580,
+    "wires": [
+      [
+        "c075edac21e576af"
+      ],
+      [
+        "4410f68da1c789c6"
+      ]
+    ]
+  },
+  {
+    "id": "d4dd87362c557d69",
+    "type": "ui_switch",
+    "z": "023c4fabe50e1cdd",
+    "name": "",
+    "label": "1h - 12h - Guard",
+    "tooltip": "",
+    "group": "b0842edc17a666ba",
+    "order": 3,
+    "width": 7,
+    "height": 1,
+    "passthru": true,
+    "decouple": "false",
+    "topic": "topic",
+    "topicType": "msg",
+    "style": "",
+    "onvalue": "true",
+    "onvalueType": "bool",
+    "onicon": "",
+    "oncolor": "",
+    "offvalue": "false",
+    "offvalueType": "bool",
+    "officon": "",
+    "offcolor": "",
+    "animate": false,
+    "className": "",
+    "x": 490,
+    "y": 580,
+    "wires": [
+      [
+        "0f114e29b3b2f30b"
+      ]
+    ]
+  },
+  {
+    "id": "a6f46a03cc4da1ce",
+    "type": "inject",
+    "z": "023c4fabe50e1cdd",
+    "name": "Trigger",
+    "props": [],
+    "repeat": "5",
+    "crontab": "",
+    "once": false,
+    "onceDelay": "2",
+    "topic": "",
+    "x": 240,
+    "y": 580,
+    "wires": [
+      [
+        "d4dd87362c557d69"
+      ]
+    ]
+  },
+  {
+    "id": "46baf515c5ca38e9",
+    "type": "inject",
+    "z": "023c4fabe50e1cdd",
+    "name": "",
+    "props": [
+      {
+        "p": "payload"
+      }
+    ],
+    "repeat": "",
+    "crontab": "",
+    "once": true,
+    "onceDelay": 0.1,
+    "topic": "",
+    "payload": "false",
+    "payloadType": "bool",
+    "x": 250,
+    "y": 540,
+    "wires": [
+      [
+        "d4dd87362c557d69"
+      ]
+    ]
+  },
+  {
+    "id": "feeff250d0f5a2bb",
+    "type": "function",
+    "z": "023c4fabe50e1cdd",
+    "name": "Grafico Gas",
+    "func": "// Supondo que msg.payload contenha um array de objetos\nlet data = msg.payload.map(item => {\n    return {\n        x: new Date(item.time).getTime(), // Converte o campo time para timestamp\n        y: item.valor // Usa o campo temperatura para o eixo y\n    };\n});\n\nmsg.payload = [{\n    series: [\"Gas\"],\n    data: [data],\n    labels: data.map(d => new Date(d.x).toLocaleString()) // Converte timestamp para string legível\n}];\n\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1450,
+    "y": 520,
+    "wires": [
+      [
+        "4e776c085bb9e571"
+      ]
+    ]
+  },
+  {
+    "id": "13ba16973c702858",
+    "type": "function",
+    "z": "023c4fabe50e1cdd",
+    "name": "Encontra Gas",
+    "func": "let pastTime = msg.pastTime; // Timestamp limite obtido do cálculo\n\nmsg.payload = {\n    tipo: \"gas\",\n    time: { $gte: pastTime } // Filtra registros das últimas 24 horas\n};\nmsg.operation = \"find\";\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1040,
+    "y": 520,
+    "wires": [
+      [
+        "01d27d43900668b1"
+      ]
+    ]
+  },
+  {
+    "id": "01d27d43900668b1",
+    "type": "mongodb4",
+    "z": "023c4fabe50e1cdd",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "Find",
+    "x": 1290,
+    "y": 520,
+    "wires": [
+      [
+        "feeff250d0f5a2bb"
+      ]
+    ]
+  },
+  {
+    "id": "0c05efaa154425b1",
+    "type": "function",
+    "z": "023c4fabe50e1cdd",
+    "name": "Encontra Gas",
+    "func": "let pastTime = msg.pastTime; // Timestamp limite obtido do cálculo\n\nmsg.payload = {\n    tipo: \"gas\",\n    time: { $gte: pastTime } // Filtra registros das últimas 24 horas\n};\nmsg.operation = \"find\";\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1040,
+    "y": 640,
+    "wires": [
+      [
+        "38fc6f4302eddfd7"
+      ]
+    ]
+  },
+  {
+    "id": "38fc6f4302eddfd7",
+    "type": "mongodb4",
+    "z": "023c4fabe50e1cdd",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "Find",
+    "x": 1290,
+    "y": 640,
+    "wires": [
+      [
+        "0be6ec129d3a15e4"
+      ]
+    ]
+  },
+  {
+    "id": "6014e7781ef89249",
+    "type": "ui_gauge",
+    "z": "023c4fabe50e1cdd",
+    "name": "",
+    "group": "b4762c254cf7a60a",
+    "order": 2,
+    "width": 6,
+    "height": 4,
+    "gtype": "gage",
+    "title": "Nivel Gás",
+    "label": "Cº",
+    "format": "{{value}}",
+    "min": "-20",
+    "max": "50",
+    "colors": [
+      "#00b0b3",
+      "#08ad05",
+      "#d93a3a"
+    ],
+    "seg1": "15",
+    "seg2": "35",
+    "diff": false,
+    "className": "",
+    "x": 1380,
+    "y": 880,
+    "wires": []
+  },
+  {
+    "id": "4e776c085bb9e571",
+    "type": "ui_chart",
+    "z": "023c4fabe50e1cdd",
+    "name": "",
+    "group": "b4762c254cf7a60a",
+    "order": 13,
+    "width": 10,
+    "height": 4,
+    "label": "Nivel Gás",
+    "chartType": "line",
+    "legend": "false",
+    "xformat": "HH:mm:ss",
+    "interpolate": "linear",
+    "nodata": "",
+    "dot": false,
+    "ymin": "-20",
+    "ymax": "50",
+    "removeOlder": 1,
+    "removeOlderPoints": "",
+    "removeOlderUnit": "3600",
+    "cutout": 0,
+    "useOneColor": false,
+    "useUTC": false,
+    "colors": [
+      "#1f77b4",
+      "#aec7e8",
+      "#ff7f0e",
+      "#2ca02c",
+      "#98df8a",
+      "#d62728",
+      "#ff9896",
+      "#9467bd",
+      "#c5b0d5"
+    ],
+    "outputs": 1,
+    "useDifferentColor": false,
+    "className": "",
+    "x": 1660,
+    "y": 580,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "2d9fe8e487b2d929",
+    "type": "mongodb4",
+    "z": "023c4fabe50e1cdd",
+    "clientNode": "f25daf229f058a19",
+    "mode": "collection",
+    "collection": "ExplorerDB",
+    "operation": "",
+    "output": "toArray",
+    "maxTimeMS": "0",
+    "handleDocId": false,
+    "name": "Find",
+    "x": 670,
+    "y": 880,
+    "wires": [
+      [
+        "57fd3939292cd87b"
+      ]
+    ]
+  },
+  {
+    "id": "57fd3939292cd87b",
+    "type": "function",
+    "z": "023c4fabe50e1cdd",
+    "name": "Seleciona Gas",
+    "func": "// Skip empty database results.\nif (!Array.isArray(msg.payload) || msg.payload.length === 0) return null;\n// Supondo que msg.payload contenha um array de objetos\nlet objetos = msg.payload;\nlet ultimoObjeto = objetos[objetos.length - 1];\nmsg.payload = ultimoObjeto.valor;\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 890,
+    "y": 880,
+    "wires": [
+      [
+        "8cb5450647781566",
+        "6014e7781ef89249"
+      ]
+    ]
+  },
+  {
+    "id": "96badd57bb301fd0",
+    "type": "function",
+    "z": "023c4fabe50e1cdd",
+    "name": "Seleciona Gas",
+    "func": "msg.payload=[{tipo: \"gas\"}];\nmsg.operation= \"find\";\nreturn msg;\n\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 440,
+    "y": 880,
+    "wires": [
+      [
+        "2d9fe8e487b2d929"
+      ]
+    ]
+  },
+  {
+    "id": "78393749e35471ce",
+    "type": "inject",
+    "z": "023c4fabe50e1cdd",
+    "name": "Trigger",
+    "props": [],
+    "repeat": "5",
+    "crontab": "",
+    "once": false,
+    "onceDelay": 0.1,
+    "topic": "",
+    "x": 240,
+    "y": 880,
+    "wires": [
+      [
+        "96badd57bb301fd0"
+      ]
+    ]
+  },
+  {
+    "id": "8cb5450647781566",
+    "type": "switch",
+    "z": "023c4fabe50e1cdd",
+    "name": "",
+    "property": "payload",
+    "propertyType": "msg",
+    "rules": [
+      {
+        "t": "gt",
+        "v": "40",
+        "vt": "num"
+      },
+      {
+        "t": "lt",
+        "v": "5",
+        "vt": "num"
+      }
+    ],
+    "checkall": "true",
+    "repair": false,
+    "outputs": 2,
+    "x": 1190,
+    "y": 960,
+    "wires": [
+      [
+        "ad009f661284220c"
+      ],
+      [
+        "445dccb33469bcb7"
+      ]
+    ]
+  },
+  {
+    "id": "ad009f661284220c",
+    "type": "ui_toast",
+    "z": "023c4fabe50e1cdd",
+    "position": "top right",
+    "displayTime": "5",
+    "highlight": "red",
+    "sendall": true,
+    "outputs": 0,
+    "ok": "OK",
+    "cancel": "",
+    "raw": false,
+    "className": "",
+    "topic": "Nivel de Gás Alto",
+    "name": "Gás Alto",
+    "x": 1380,
+    "y": 940,
+    "wires": []
+  },
+  {
+    "id": "445dccb33469bcb7",
+    "type": "ui_toast",
+    "z": "023c4fabe50e1cdd",
+    "position": "top right",
+    "displayTime": "5",
+    "highlight": "red",
+    "sendall": true,
+    "outputs": 0,
+    "ok": "OK",
+    "cancel": "",
+    "raw": false,
+    "className": "",
+    "topic": "Nivel do Gás Baixo",
+    "name": "Gás Baixo",
+    "x": 1390,
+    "y": 980,
+    "wires": []
+  },
+  {
+    "id": "0be6ec129d3a15e4",
+    "type": "function",
+    "z": "023c4fabe50e1cdd",
+    "name": "Grafico Gas",
+    "func": "// Supondo que msg.payload contenha um array de objetos\nlet data = msg.payload.map(item => {\n    return {\n        x: new Date(item.time).getTime(), // Converte o campo time para timestamp\n        y: item.valor // Usa o campo temperatura para o eixo y\n    };\n});\n\nmsg.payload = [{\n    series: [\"Gas\"],\n    data: [data],\n    labels: data.map(d => new Date(d.x).toLocaleString()) // Converte timestamp para string legível\n}];\n\nreturn msg;\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1450,
+    "y": 640,
+    "wires": [
+      [
+        "4e776c085bb9e571"
+      ]
+    ]
+  },
+  {
+    "id": "32cfb0d72fb73418",
+    "type": "inject",
+    "z": "023c4fabe50e1cdd",
+    "name": "",
+    "props": [
+      {
+        "p": "payload"
+      }
+    ],
+    "repeat": "",
+    "crontab": "",
+    "once": false,
+    "onceDelay": 0.1,
+    "topic": "",
+    "payload": "25",
+    "payloadType": "num",
+    "x": 230,
+    "y": 80,
+    "wires": [
+      [
+        "9b1d80ced7420714"
+      ]
+    ]
+  },
+  {
+    "id": "a2adbcea8b3c16bf",
+    "type": "inject",
+    "z": "023c4fabe50e1cdd",
+    "name": "",
+    "props": [
+      {
+        "p": "payload"
+      }
+    ],
+    "repeat": "",
+    "crontab": "",
+    "once": false,
+    "onceDelay": 0.1,
+    "topic": "",
+    "payload": "0",
+    "payloadType": "num",
+    "x": 230,
+    "y": 40,
+    "wires": [
+      [
+        "9b1d80ced7420714"
+      ]
+    ]
+  },
+  {
+    "id": "c27b90b492462e34",
+    "type": "ui_template",
+    "z": "86b360808762a3fa",
+    "group": "",
+    "name": "",
+    "order": 0,
+    "width": 0,
+    "height": 0,
+    "format": "\n<style>\n    \n    ui-card-panel {\n        border-radius: 20px;\n        box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);\n        \n    }\n    \n    .nr-dashboard-theme .nr-dashboard-button button { \n        \n        display: inline-block;\n        font-size: 16px;\n        border-radius: 25px; /* Arredondando as bordas */ \n        \n        }\n    \n    \n    .nr-dashboard-cardcontainer {      \n        padding-bottom: 50px;\n    }\n    \n  \n    \n    .nr-dashboard-textinput md-input-container .md-input { \n        // padding: 12px 20px; \n        padding-left: 10px; \n        border-radius: 12px; /* Arredondando as bordas */ margin: 4px 2px; box-sizing: border-box; \n    }\n    \n    \n    \n</style>\n",
+    "storeOutMessages": true,
+    "fwdInMessages": true,
+    "resendOnRefresh": true,
+    "templateScope": "global",
+    "className": "",
+    "x": 320,
+    "y": 80,
+    "wires": [
+      []
+    ]
+  }
+]

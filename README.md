@@ -38,7 +38,7 @@ The firmware publishes sensor values approximately every ten seconds. The origin
 
 ![Original Node-RED control centre with directional commands, speed control and switches](docs/dashboard-controls.png)
 
-The historical interface includes pages for [motion-related telemetry](docs/dashboard-motion.jpg) and [environmental telemetry](docs/dashboard-atmosphere.jpg). The screenshots show the original implementation, not a newly deployed dashboard. See [Dashboard and MQTT interface](docs/DASHBOARD.md) for the architecture and recoverable message contract.
+The historical interface includes pages for [motion-related telemetry](docs/dashboard-motion.jpg) and [environmental telemetry](docs/dashboard-atmosphere.jpg). The recovered export also contains a GuardBot page for the additional gas channel. The screenshots show the original implementation, not a newly deployed dashboard. See [Dashboard and MQTT interface](docs/DASHBOARD.md) and [Node-RED setup](dashboard/README.md).
 
 ## Repository structure
 
@@ -48,6 +48,8 @@ The historical interface includes pages for [motion-related telemetry](docs/dash
 | [Configuration template](firmware/robotic_car/secrets.example.h) | Local Wi-Fi and MQTT configuration |
 | [Hardware](hardware/) | Recovered STL models for the front and rear bumpers |
 | [Hardware notes](docs/HARDWARE.md) | Report-based bill of materials, pin references and build limitations |
+| [Node-RED flow export](dashboard/flows.json) | Recovered 398-node dashboard and MongoDB integration, sanitized for local setup |
+| [Dashboard setup](dashboard/README.md) | Import, configure and verify the flows |
 | [Dashboard documentation](docs/DASHBOARD.md) | Data flow, MQTT contract and original dashboard screenshots |
 | [Chassis prototype](docs/chassis-prototype.jpg) | Earlier mechanical prototype photograph |
 
@@ -57,7 +59,7 @@ The historical interface includes pages for [motion-related telemetry](docs/dash
 2. Install compatible libraries for the sketch: ArduinoMqttClient, DHT22, Digital_Light_TSL2561, rgb_lcd and BMM150, alongside the board's WiFi and Wire libraries. The original dependency and board-package versions were not recovered.
 3. Copy `secrets.example.h` to `secrets.h`. Configure an isolated lab network and private authenticated MQTT broker, with a unique topic prefix. Never commit `secrets.h`.
 4. Compile before connecting hardware. Verify sensor voltage compatibility, motor supply, wiring and physical motor power isolation. Test with the wheels lifted.
-5. The original Node-RED export is not yet available. The [dashboard notes](docs/DASHBOARD.md) document how the original system communicated, but are not an importable replacement.
+5. Import the recovered [Node-RED flow export](dashboard/flows.json) into a separate test instance. Follow the [dashboard setup guide](dashboard/README.md) to configure the private MQTT broker and MongoDB before enabling the flows.
 
 ## Verification and archive status
 
@@ -69,12 +71,12 @@ This is a historical academic prototype, not production robot-control software. 
 | Front and rear bumper STL models | Recovered; binary STL structure checked |
 | Assembled robot photographs | Recovered from final report |
 | Original dashboard screenshots | Recovered from final report |
-| Original Node-RED flow export | Not yet recovered |
+| Original Node-RED flow export | Recovered; credentials removed; static checks passed |
 | Power-bank platform STL | Not yet recovered |
-| Original demonstration video | Not yet recovered |
 | Firmware build and physical retest | Not performed for this archive |
+| Dashboard runtime and end-to-end test | Not performed for this archive |
 
-The connection configuration and MQTT namespace were separated from the original sketch for this archive; motor-control logic was not otherwise redesigned. The screenshots retain the original interface and Portuguese labels. No new runtime results are asserted.
+The connection configuration and MQTT namespace were separated from the original sketch for this archive; motor-control logic was not otherwise redesigned. The Node-RED export retains its original layout and wiring, with private configuration defaults and a small empty-database guard in 12 functions. All 398 node IDs and references, 22 MQTT topics and 100 function-node syntax checks passed. The screenshots retain the original interface and Portuguese labels. No new runtime results are asserted.
 
 ## Credits
 

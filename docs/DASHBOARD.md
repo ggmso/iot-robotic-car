@@ -60,6 +60,6 @@ These are historical interface details, not a validated control API. The firmwar
 
 ## Reproducibility
 
-The original Node-RED JSON export, exact Node-RED/dashboard versions, connection parameters and MongoDB configuration have not been recovered. The screenshots and message contract establish the original architecture, but are not a runnable dashboard. A future recovery should export flows without credentials, configure the same private MQTT prefix as the firmware, and verify data ingestion and commands in a controlled environment.
+The original Node-RED JSON export is now available in [dashboard/flows.json](../dashboard/flows.json), including the GuardBot page for additional gas telemetry. The archive removes original connection material and credentials, disables flows until local configuration is complete, and adds guards for empty database results. See the [setup guide](../dashboard/README.md) for palette requirements and local configuration. Exact historical package versions were not recovered. Static checks passed; running the dashboard, database and robot together remains unverified.
 
 Source: original *Robot Explorer* report, printed pages 7–10, and the recovered sketch. Screenshots are extracted from that report and show historical data.
