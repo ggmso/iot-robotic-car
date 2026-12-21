@@ -1,0 +1,9 @@
+# Local Wi-Fi and MQTT credentials
+secrets.h
+.env
+.env.*
+!.env.example
+# Build output and editor files
+build/
+.vscode/
+.DS_Store
