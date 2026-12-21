@@ -1,53 +1,88 @@
-# IoT Robotic Car
+# Robot Explorer — IoT Robotic Car
 
-An academic group prototype developed at Iscte – Instituto Universitário de Lisboa. The car combines remote motion control, predefined movement sequences, environmental sensing, and mechanical prototyping.
+A Wi-Fi-controlled mobile robot for remote environmental monitoring, developed during the Internet of Things Laboratory course at Iscte – Instituto Universitário de Lisboa (2024–2025). The original prototype connects an Arduino GIGA R1 WiFi to a Node-RED dashboard and MongoDB through MQTT.
 
-![Chassis and 3D-printed bumper prototype](docs/chassis-prototype.jpg)
+<p align="center">
+  <img src="docs/robot-explorer-front.jpg" alt="Assembled Robot Explorer, front view" width="270">
+  <img src="docs/robot-explorer-side.jpg" alt="Assembled Robot Explorer, side view" width="270">
+  <img src="docs/robot-explorer-top.jpg" alt="Robot Explorer electronics, top view" width="270">
+</p>
+
+*Original photographs of the assembled robot, recovered from the project report.*
 
 ## Features
 
-- Wi-Fi connectivity and MQTT-based telemetry and remote commands.
-- Directional motor control and execution of predefined or user-supplied movement sequences.
-- Front and rear distance sensing, temperature and humidity measurement, light sensing, water detection, air/gas sensing and magnetometer-derived measurements.
-- Local LED and buzzer indicators; I²C communication with the motor controller.
-- Two STL files for 3D-printed front and rear bumper components.
+- Remote directional control, motor speed adjustment, two predefined movement sequences and custom movement commands.
+- Environmental monitoring: temperature, humidity, light, water detection and air quality.
+- Front and rear ultrasonic distance sensing and magnetometer-derived readings.
+- Local LED and buzzer indicators, including proximity and low-light logic.
+- Periodic MQTT telemetry, MongoDB data storage, live gauges, historical charts and command logs.
+- Custom 3D-printed mounting components and sensor bumpers.
 
 ## Architecture
 
 ```mermaid
 flowchart LR
-    Controller[Remote controller] <-->|MQTT| Broker[Private lab broker]
-    Broker <-->|Wi-Fi / MQTT| MCU[Arduino-compatible controller]
-    Sensors[Environment and distance sensors] --> MCU
-    MCU -->|I2C| Motors[Motor controller]
-    MCU --> Indicators[LED and buzzer]
+    Operator[Operator] <--> NR[Node-RED dashboard / flows]
+    NR <-->|MQTT| Broker[MQTT broker]
+    NR <-->|Insert and query| DB[(MongoDB)]
+    Broker <-->|Wi-Fi / MQTT| MCU[Arduino GIGA R1 WiFi]
+    Sensors[Environmental and distance sensors] --> MCU
+    MCU -->|I2C| Motors[Motor driver and TT motors]
+    MCU --> Indicators[LEDs and buzzer]
 ```
+
+The firmware publishes sensor values approximately every ten seconds. The original Node-RED flows transform MQTT readings into timestamped records, store them in MongoDB, and query the database for current values and 1-hour or 12-hour charts. Commands travel in the opposite direction through MQTT.
+
+## Original dashboard
+
+![Original Node-RED control centre with directional commands, speed control and switches](docs/dashboard-controls.png)
+
+The historical interface includes pages for [motion-related telemetry](docs/dashboard-motion.jpg) and [environmental telemetry](docs/dashboard-atmosphere.jpg). The screenshots show the original implementation, not a newly deployed dashboard. See [Dashboard and MQTT interface](docs/DASHBOARD.md) for the architecture and recoverable message contract.
 
 ## Repository structure
 
 | Path | Description |
 | --- | --- |
-| `firmware/robotic_car/robotic_car.ino` | Recovered academic firmware |
-| `firmware/robotic_car/secrets.example.h` | Local Wi-Fi and MQTT configuration template |
-| `hardware/front-bumper.stl` | Front bumper 3D model |
-| `hardware/rear-bumper.stl` | Rear bumper 3D model |
-| `docs/chassis-prototype.jpg` | Photograph of the chassis and bumper prototype |
+| [Firmware](firmware/robotic_car/robotic_car.ino) | Recovered Arduino sketch |
+| [Configuration template](firmware/robotic_car/secrets.example.h) | Local Wi-Fi and MQTT configuration |
+| [Hardware](hardware/) | Recovered STL models for the front and rear bumpers |
+| [Hardware notes](docs/HARDWARE.md) | Report-based bill of materials, pin references and build limitations |
+| [Dashboard documentation](docs/DASHBOARD.md) | Data flow, MQTT contract and original dashboard screenshots |
+| [Chassis prototype](docs/chassis-prototype.jpg) | Earlier mechanical prototype photograph |
 
 ## Development setup
 
-The exact board and original library versions have not yet been identified from the recovered files. The sketch includes ArduinoMqttClient, WiFi, Wire, DHT22, Digital_Light_TSL2561, rgb_lcd and BMM150 libraries. Confirm the original board, pin assignments, motor driver and compatible libraries before attempting to compile.
+1. Open the `firmware/robotic_car` sketch folder in Arduino IDE and select Arduino GIGA R1 WiFi.
+2. Install compatible libraries for the sketch: ArduinoMqttClient, DHT22, Digital_Light_TSL2561, rgb_lcd and BMM150, alongside the board's WiFi and Wire libraries. The original dependency and board-package versions were not recovered.
+3. Copy `secrets.example.h` to `secrets.h`. Configure an isolated lab network and private authenticated MQTT broker, with a unique topic prefix. Never commit `secrets.h`.
+4. Compile before connecting hardware. Verify sensor voltage compatibility, motor supply, wiring and physical motor power isolation. Test with the wheels lifted.
+5. The original Node-RED export is not yet available. The [dashboard notes](docs/DASHBOARD.md) document how the original system communicated, but are not an importable replacement.
 
-1. Open the `firmware/robotic_car` sketch folder in Arduino IDE.
-2. Copy `secrets.example.h` to `secrets.h` locally. Set the credentials for an isolated test network and a private authenticated broker; use a unique MQTT topic namespace. Do not commit `secrets.h`.
-3. Install the original compatible board package and libraries, then compile before connecting any hardware.
-4. Review the wiring, power supply and motor safety before running on a controlled test stand with wheels lifted and a physical way to disconnect motor power.
+## Verification and archive status
 
-## Safety and verification
+This is a historical academic prototype, not production robot-control software. MQTT uses a non-TLS Wi-Fi client. The sketch lacks production-grade command authorization, a verified connection-loss fail-safe, and validated collision avoidance. Do not expose it to a public broker or operate it unattended. Dashboard labels for speed and inclination represent magnetometer-derived angles in the recovered firmware, not independently validated speed or inclination measurements.
 
-This is historical academic firmware rather than production robot control software. The original implementation uses MQTT over a non-TLS Wi-Fi client and does not provide production-grade command authorization, a reliable emergency stop on connection loss or obstacle avoidance. Do not expose it to a public broker or operate it unattended. Motor behavior and sensor calibration need validation on the original hardware. The connection configuration and topic namespace have been separated from the recovered sketch; no motor-control logic was otherwise redesigned.
+| Artifact | Status |
+| --- | --- |
+| Firmware and configuration template | Recovered; credentials removed |
+| Front and rear bumper STL models | Recovered; binary STL structure checked |
+| Assembled robot photographs | Recovered from final report |
+| Original dashboard screenshots | Recovered from final report |
+| Original Node-RED flow export | Not yet recovered |
+| Power-bank platform STL | Not yet recovered |
+| Original demonstration video | Not yet recovered |
+| Firmware build and physical retest | Not performed for this archive |
 
-The original local credentials were removed from the repository. The STL files were checked for valid binary triangle counts. Firmware compilation and physical tests have not been performed for this snapshot.
+The connection configuration and MQTT namespace were separated from the original sketch for this archive; motor-control logic was not otherwise redesigned. The screenshots retain the original interface and Portuguese labels. No new runtime results are asserted.
 
 ## Credits
 
-Academic group project (original submission file: `Codigo_Funcional_Final_Grupo_8.ino`). Portfolio archive maintained by Guilherme Mendes. Individual contributions and group-member credits should be confirmed before public release; no new reuse license is asserted.
+Internet of Things Laboratory — Iscte, Group 2, 2024–2025.
+
+- Guilherme Gregório Mendes
+- Pedro Afonso Santana
+- Rafael André Silva
+- Tiago Miguel Felício
+
+Source: the group's final *Robot Explorer* report (architecture, hardware and dashboard sections). The recovered firmware filename refers to Group 8, but the original embedded MQTT namespace and the final report both identify Group 2. Individual contributions are not inferred. This portfolio archive is maintained by Guilherme Mendes; no new reuse license is asserted.
