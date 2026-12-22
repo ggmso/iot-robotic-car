@@ -63,6 +63,8 @@ The historical interface includes pages for [motion-related telemetry](docs/dash
 
 ## Verification and archive status
 
+Run `node dashboard/test-flows.js` from the repository root to validate the exported flows offline. The check covers node references, MQTT topics, connection defaults and sample transformations.
+
 This is a historical academic prototype, not production robot-control software. MQTT uses a non-TLS Wi-Fi client. The sketch lacks production-grade command authorization, a verified connection-loss fail-safe, and validated collision avoidance. Do not expose it to a public broker or operate it unattended. Dashboard labels for speed and inclination represent magnetometer-derived angles in the recovered firmware, not independently validated speed or inclination measurements.
 
 | Artifact | Status |

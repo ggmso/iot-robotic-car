@@ -4,7 +4,7 @@ The original export was recovered in December 2026. All three archived copies we
 
 ## Import and configure
 
-1. Use a separate Node-RED development instance. Install compatible versions of the classic `node-red-dashboard` palette (the historical `ui_*` node types) and `node-red-contrib-mongodb4`. Exact original versions were not recovered; the classic dashboard is not the newer Dashboard 2 UI.
+1. Use a separate Node-RED development instance. Install compatible versions of the classic `node-red-dashboard` palette, `node-red-node-ui-list` for the four `ui_list` widgets, and `node-red-contrib-mongodb4`. Exact original versions were not recovered; the classic dashboard is not the newer Dashboard 2 UI.
 2. Import [flows.json](flows.json) through the editor's import option into that separate instance. The four editor tabs are deliberately disabled and the broker is configured not to connect automatically.
 3. In the MQTT configuration node, replace the loopback address with your isolated authenticated broker and enter credentials locally. Change the 22 MQTT topics' `/your-unique-lab-robot` prefix to the same unique value used in the firmware's local `secrets.h`. Enable auto-connect only when ready.
 4. Configure the MongoDB client for your own test database. Both URI and individual connection fields have been replaced with loopback examples for `robot_explorer`; the collection referenced by the original flow is `ExplorerDB`. Ensure the local database and credentials are correct. Do not commit any configured connection URI, credentials or local exports. Configure appropriate database permissions and transport security.
